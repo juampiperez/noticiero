@@ -1,21 +1,573 @@
 {
- "updated": "2026-11-28T20:27:16.962587+00:00",
+ "updated": "2026-11-29T01:30:40.179521+00:00",
  "items": [
   {
    "category": "Deportes",
    "source": "Infobae Deportes",
-   "title": "El blooper con la cámara aérea y una Copa Libertadores inflable que demoró el inicio de la final Estudiantes-Palmeiras",
-   "summary": "La “Spidercam” quedó atascada sobre la punta del objeto inflable y obligó a un breve retraso en Montevideo",
-   "link": "https://www.infobae.com/deportes/2026/11/28/el-blooper-con-la-camara-aerea-y-una-copa-libertadores-inflable-que-demoro-el-inicio-de-la-final-estudiantes-palmeiras/",
-   "date": "2026-11-28T20:24:54+00:00"
+   "title": "River Plate vence a Instituto en Alta Córdoba por los cuartos de final del Torneo Clausura",
+   "summary": "El Millonario quiere dar otro paso en el certamen. El vencedor de la llave se medirá a Vélez o Independiente. Televisa ESPN Premium",
+   "link": "https://www.infobae.com/deportes/2026/11/28/river-plate-buscara-pisar-fuerte-ante-instituto-en-cordoba-para-meterse-en-las-semifinales-del-clausura-hora-tv-y-posibles-formaciones/",
+   "date": "2026-11-29T01:25:23+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Palmeiras y otra plaza más para Brasil: así quedó el mapa de clasificados a la Copa Libertadores",
+   "summary": "El Verdao se consagró en Montevideo y logró un cupo más para el fútbol brasileño.",
+   "link": "https://www.ole.com.ar/futbol-internacional/libertadores/palmeiras-brasil-clasificados-copa-libertadores-internacional-verdao-internacional_0_zDQ6Dk7cgo.html",
+   "date": "2026-11-29T01:18:45+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Video: el saludo del hijo de Gallardo con Ponzio y compañía antes del Instituto vs River",
+   "summary": "Matías Gallardo, hijo del Muñeco, pasó por el banco del Millonario antes del inicio del partido en Alta Córdoba.",
+   "link": "https://www.ole.com.ar/futbol-primera/video-saludo-hijo-gallardo-ponzio_0_N8Hfn3LURP.html",
+   "date": "2026-11-29T01:15:19+00:00"
   },
   {
    "category": "Deportes",
    "source": "Infobae Deportes",
-   "title": "Estudiantes de La Plata busca la gloria en la final de la Copa Libertadores ante Palmeiras",
-   "summary": "En el estadio Centenario de Montevideo, el Pincha intenta conquistar el quinto trofeo continental de su historia ante el elenco brasileño",
+   "title": "Independiente y Vélez definen el pase a las semifinales del Torneo Clausura en el alargue",
+   "summary": "Durante los 90 minutos iniciales, no se sacaron ventajas en el estadio José Amalfitani. Transmite TNT Sports",
+   "link": "https://www.infobae.com/deportes/2026/11/28/independiente-visitara-a-velez-por-el-pase-a-las-semifinales-del-torneo-clausura-hora-tv-y-formaciones/",
+   "date": "2026-11-29T01:15:15+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Instituto vs. River, EN VIVO por el Torneo Clausura: tras el gol de Montiel, Driussi no pudo de penal y el partido sigue 1-0",
+   "summary": "En el inicio del partido, Espindola probó de afuera y, tras un rebote del arquero, el lateral derecho apareció solo para empujar la pelota. Seguilo en Olé.",
+   "link": "https://www.ole.com.ar/futbol-primera/instituto-vs-river-vivo-hora-ver-hoy-torneo-clausura-cuartos-final-tv-online-formaciones_0_Bf5vSWVNHD.html",
+   "date": "2026-11-29T01:14:00+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Excavaban para instalar una subestación eléctrica y hallaron más de 200 monedas celtas de plata enterradas hace más de 2.000 años en Hungría",
+   "summary": "El tesoro pudo ser una ofrenda ritual o un intento de proteger riquezas ante una crisis. La investigación también reveló restos prehistóricos y romanos",
+   "link": "https://www.infobae.com/america/ciencia-america/2026/11/29/excavaban-para-instalar-una-subestacion-electrica-y-hallaron-mas-de-200-monedas-celtas-de-plata-enterradas-hace-mas-de-2000-anos-en-hungria/",
+   "date": "2026-11-29T01:07:27+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "El comodín de Arruabarrena en el 11 de Boca contra Gimnasia LP",
+   "summary": "El Xeneize recibe al Lobo este domingo en la Bombonera por los cuartos de final del torneo Clausura y el entrenador ya tiene su plan listo en el armado del equipo.",
+   "link": "https://www.ole.com.ar/boca-juniors/equipo-11-boca-tomas-belmonte-milton-delgado-gimnasia-plata-cuartos-playoff_0_0YdPX46lDu.html",
+   "date": "2026-11-29T00:41:39+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "Con Nicolás Kreplak como vocero, el espacio de Kicillof convocó desde Córdoba a un acuerdo federal de salud",
+   "summary": "El ministro de Salud bonaerense encabezó el cierre del 13° Encuentro Nacional de Salud, donde planteó que \"el sector tiene que ser un impulsor de la transformación de lo que viene\"",
+   "link": "https://www.infobae.com/politica/2026/11/29/con-nicolas-kreplak-como-vocero-el-espacio-de-kicillof-convoco-desde-cordoba-a-un-acuerdo-federal-de-salud/",
+   "date": "2026-11-29T00:34:15+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "En Guatemala fuerzas de seguridad capturan a 13 personas en 39 allanamientos contra dos redes criminales",
+   "summary": "El laboratorio clandestino de Izabal contenía cocaína, marihuana y 869 envoltorios para fraccionar estupefacientes. El ente investigador indicó que el inmueble era empleado para procesar sustancias ilícitas y que nueve celulares y registros contables serán examinados para…",
+   "link": "https://www.infobae.com/guatemala/2026/11/29/en-guatemala-fuerzas-de-seguridad-capturan-a-13-personas-en-39-allanamientos-contra-dos-redes-criminales/",
+   "date": "2026-11-29T00:32:59+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Honduras: 13 personas huyeron de Sulaco tras amenazas atribuidas al “Cártel del Diablo” para despojarlas de sus tierras y ganado",
+   "summary": "Tres familias abandonaron sus viviendas, propiedades y animales hace más de 15 días y salieron del país para proteger sus vidas. Uno de los afectados aseguró que recibieron un ultimátum de 24 horas para marcharse o serían asesinados.",
+   "link": "https://www.infobae.com/honduras/2026/11/29/honduras-13-personas-huyeron-de-sulaco-tras-amenazas-atribuidas-al-cartel-del-diablo-para-despojarlas-de-sus-tierras-y-ganado/",
+   "date": "2026-11-29T00:32:56+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Laureano Ortega Murillo inaugura embajada en Minsk: una deuda de USD 118 millones, cinco créditos y 247 ambulancias de por medio",
+   "summary": "El hijo de los copresidentes nicaragüenses encabezó la apertura de una representación diplomática en Bielorrusia. Los compromisos financieros con ese país europeo han crecido en acuerdos que incluyen maquinaria, fármacos y vehículos de emergencia.",
+   "link": "https://www.infobae.com/nicaragua/2026/11/29/laureano-ortega-murillo-inaugura-embajada-en-minsk-una-deuda-de-usd-118-millones-cinco-creditos-y-247-ambulancias-de-por-medio/",
+   "date": "2026-11-29T00:32:22+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "Radiografía de PAMI: con Santiago Caputo en las sombras, la nueva conducción enfrenta números en rojo y prestaciones acotadas",
+   "summary": "Los problemas históricos de la obra social de los jubilados suman una deuda creciente y tironeos con Economía; en ese contexto desembarcó la nueva directora, Verónica Gabriela Pérez",
+   "link": "https://www.lanacion.com.ar/politica/radiografia-de-pami-con-santiago-caputo-en-las-sombras-la-nueva-conduccion-enfrenta-numeros-en-rojo-nid28112026/",
+   "date": "2026-11-29T00:19:31+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "El frío saludo entre Juan Sebastián Verón y Claudio Tapia durante la premiación de Estudiantes como subcampeón de la Libertadores",
+   "summary": "Los presidentes del Pincha y de la AFA coincidieron en la ceremonia y expusieron la difícil relación que sostienen en el último tiempo",
+   "link": "https://www.infobae.com/deportes/2026/11/28/el-frio-saludo-de-juan-sebastian-veron-y-claudio-tapia-durante-la-premiacion-de-estudiantes-como-subcampeon-de-la-libertadores/",
+   "date": "2026-11-29T00:07:14+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Los dos cambios de último momento en River para jugar ante Instituto",
+   "summary": "Además del regreso de Gonzalo Montiel, el equipo de Leonardo Ponzio tendrá novedades en Alta Córdoba.",
+   "link": "https://www.ole.com.ar/river-plate/river-plate-lucas-beltran-sebastian-driussi-cambio-ultimo-momento-instituto-clausura_0_mqUrkZm5Dm.html",
+   "date": "2026-11-29T00:02:07+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Con rivalidad en aumento, Boca y Palmeiras se vuelven a cruzar en una final casi tres décadas después",
+   "summary": "La consagración de los brasileños en la Libertadores los clasificó a la Recopa, donde ya esperaba el Xeneize. Los antecedentes de un cruce de gigantes.",
+   "link": "https://www.ole.com.ar/boca-juniors/boca-palmeiras-recopasudamericana-bombonera-copalibertadores-chiquitoromero-polfernandez_0_oqiOKXiTIa.html",
+   "date": "2026-11-29T00:00:57+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "El fallo del Tribunal del Mar: una derrota en la causa Malvinas, de la mano de la improvisación y agravios contraproducentes",
+   "summary": "El Reino Unido incluyó entre sus argumentos recientes discursos del presidente Javier Milei para demostrar la existencia de un interés político y exponer sus contradicciones",
+   "link": "https://www.lanacion.com.ar/politica/el-fallo-del-tribunal-del-mar-una-derrota-en-la-causa-malvinas-de-la-mano-de-la-improvisacion-y-nid28112026/",
+   "date": "2026-11-28T23:56:54+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "El baile de la presidenta de Palmeiras con los jugadores para celebrar la Copa Libertadores contra Estudiantes: “Cumplí mi promesa”",
+   "summary": "Leila Pereira acaparó los flashes de los festejos del Verdao en Montevideo luego de convertirse en la primera mandataria mujer de la historia en conquistar el trofeo continental",
+   "link": "https://www.infobae.com/deportes/2026/11/28/el-baile-de-la-presidenta-de-palmeiras-con-los-jugadores-para-celebrar-la-copa-libertadores-contra-estudiantes-cumpli-mi-promesa/",
+   "date": "2026-11-28T23:52:20+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "La recesión técnica dejó un “arrastre estadístico” positivo para el cierre del año, según un informe privado",
+   "summary": "Una consultora precisó la aritmética sectorial del nivel de actividad. Septiembre dejó un impulso para el cuarto trimestre, pero el crecimiento de los primeros nueve meses fue un quinto de la proyección oficial",
+   "link": "https://www.infobae.com/economia/2026/11/28/la-recesion-tecnica-dejo-un-arrastre-estadistico-positivo-para-el-cierre-del-ano-segun-un-informe-privado/",
+   "date": "2026-11-28T23:51:03+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Los mejores memes tras la derrota de Estudiantes ante Palmeiras en la final de la Copa Libertadores",
+   "summary": "Las redes sociales fueron lugar de bromas y comentarios después de que el Pincha no pudo llevarse el certamen de clubes más importante de Sudamérica",
+   "link": "https://www.infobae.com/deportes/2026/11/28/los-mejores-memes-tras-la-derrota-de-estudiantes-ante-palmeiras-en-la-final-de-la-copa-libertadores/",
+   "date": "2026-11-28T23:43:51+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Fernando Muslera, del dolor por la derrota de Estudiantes ante Palmeiras a un anuncio para la TV: se retira del fútbol",
+   "summary": "El arquero uruguayo confirmó su decisión minutos después de perder la final de la Copa Libertadores en Montevideo. A los 40 años, le puso punto final a una extensa trayectoria que incluyó cinco Mundiales, una Copa América y 14 temporadas en Galatasaray. En Estudiantes ganó…",
+   "link": "https://www.clarin.com/deportes/fernando-muslera-dolor-derrota-estudiantes-palmeiras-anuncio-tv-retira-futbol_0_YLZT0b9AyX.html",
+   "date": "2026-11-28T23:43:08+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "El posteo de Chiqui Tapia para felicitar a Palmeiras",
+   "summary": "Luego de la final de la Libertadores, el presidente de la AFA le envió un mensaje al Verdao por la obtención de la Copa.",
+   "link": "https://www.ole.com.ar/futbol-internacional/libertadores/posteo-chiqui-tapia-felicitar-palmeiras_0_7JILm0TuvB.html",
+   "date": "2026-11-28T23:40:37+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "La emoción del Flaco López tras ganar la Libertadores con Palmeiras: \"No se nos estaba dando\" y \"lo ganamos como equipo\"",
+   "summary": "El delantero argentino del Verdao levantó el título con el conjunto paulista y no ocultó su alegría. \"Estoy muy feliz\", admitió.",
+   "link": "https://www.ole.com.ar/futbol-internacional/libertadores/flaco-lopez-libertadores-campeon-palmeiras-emocion_0_R7AWuYaidL.html",
+   "date": "2026-11-28T23:37:38+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Video: el baile de la presidenta de Palmeiras tras ganar la Copa Libertadores",
+   "summary": "Leila Pereira cumplió con una promesa y se movió al ritmo del funk en el Centenario. Además, dejó un mensaje para las mujeres.",
+   "link": "https://www.ole.com.ar/futbol-internacional/libertadores/video-baile-presidenta-palmeiras-copa-libertadores_0_bhADRZqZdf.html",
+   "date": "2026-11-28T23:36:11+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "San Lorenzo en alerta por Facundo Farías: deuda salarial, futuro en duda y el interés de otros clubes",
+   "summary": "El atacante prestado por Estudiantes sufre los atrasos económicos del Ciclón, mientras Ruben Darío Insua teme perder a una pieza clave del plantel profesional.",
+   "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-facundo-farias-insua-atraso-salarial-futuro_0_5MNK3zbcz4.html",
+   "date": "2026-11-28T23:33:16+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "La trampa en la que se refugia Milei",
+   "summary": "La política rescató al Gobierno en una semana de turbulencia financiera en la que volvieron viejos fantasmas y se constató la recesión; el riesgo de no cambiar el plan y apostar todo a la ficha del antikirchnerismo",
+   "link": "https://www.lanacion.com.ar/politica/la-trampa-en-la-que-se-refugia-milei-nid28112026/",
+   "date": "2026-11-28T23:33:00+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Brasil superó a la Argentina en Copas Libertadores por primera vez en 58 años",
+   "summary": "Desde que Chiqui Tapia llegó a la AFA, los clubes del país ganaron apenas una de las últimas diez ediciones del torneo. La consagración de Palmeiras esta tarde sentenció un proceso de caída que se viene gestando hace una década",
+   "link": "https://www.infobae.com/deportes/2026/11/28/brasil-supero-a-la-argentina-en-copas-libertadores-por-primera-vez-en-58-anos/",
+   "date": "2026-11-28T23:29:03+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Estudiantes, de la ilusión a la decepción más grande: llevó miles de hinchas a Montevideo pero no pudo ganar la quinta Libertadores",
+   "summary": "El Pincha no pudo con Palmeiras: cayó 1-0 en el Centenario con gol de Ramón Sosa. Fue el final de una campaña llena de mística, que se quedó en las puertas de la gloria. La hinchada que llegó desde La Plata vibró en las tribunas de un estadio mítico.",
+   "link": "https://www.clarin.com/deportes/estudiantes-ilusion-decepcion-grande-llevo-miles-hinchas-montevideo-pudo-ganar-quinta-libertadores_0_djkXmevm7f.html",
+   "date": "2026-11-28T23:20:53+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Los cuatro nuevos tributos que Cuba planea aprobar en diciembre y lo que implicarían para trabajadores privados y empresas",
+   "summary": "El Ministerio de Finanzas y Precios adelantó las propuestas antes de que la Asamblea Nacional las debata. Una de las medidas habilita restricciones de salida del país para quienes tengan deudas fiscales",
+   "link": "https://www.infobae.com/cuba/2026/11/28/los-cuatro-nuevos-tributos-que-cuba-planea-aprobar-en-diciembre-y-lo-que-implicarian-para-trabajadores-privados-y-empresas/",
+   "date": "2026-11-28T23:10:18+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Guatemala: las exportaciones de jabones, plásticos y papel crecen 13.5% y alcanzan USD 1,165.5 millones",
+   "summary": "Los detergentes y jabones lideran el crecimiento al sumar USD 333,6 millones en nueve meses. El avance respondió a un incremento de 17,5% en los despachos y a una subida de 2% en el valor medio por kilogramo, según los registros oficiales del Banguat disponibles",
+   "link": "https://www.infobae.com/guatemala/2026/11/28/guatemala-las-exportaciones-de-jabones-plasticos-y-papel-crecen-135-y-alcanzan-usd-11655-millones/",
+   "date": "2026-11-28T23:07:47+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Honduras incinera más de media tonelada de droga valorada en casi un millón de dólares",
+   "summary": "La destrucción incluyó 520 paquetes de marihuana y varios decomisos de cocaína realizados en diferentes operaciones y procesos penales. La diligencia fue coordinada por la Fiscalía Especial Contra el Crimen Organizado en Puerto Cortés.",
+   "link": "https://www.infobae.com/honduras/2026/11/28/honduras-incinera-mas-de-media-tonelada-de-droga-valorada-en-casi-un-millon-de-dolares/",
+   "date": "2026-11-28T23:05:41+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "El allanamiento en la nueva mansión vinculada a la AFA duró más de cinco horas y la Justicia ya analiza el material secuestrado",
+   "summary": "El procedimiento ordenado por Rafecas en el predio en Pilar se extendió durante la madrugada; el fiscal González conformó un equipo de trabajo y el lunes conocería el resultado del operativo",
+   "link": "https://www.lanacion.com.ar/politica/el-allanamiento-en-la-nueva-mansion-vinculada-a-la-afa-duro-mas-de-cinco-horas-y-la-justicia-ya-nid28112026/",
+   "date": "2026-11-28T23:00:25+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "El frío saludo de Juan Sebastián Verón con Chiqui Tapia en la premiación de Estudiantes como subcampeón de América",
+   "summary": "En plena frustración por la derrota, la Bruja tuvo que darle la mano al presidente de la AFA. Hace un año que están en conflicto, y tuvieron que convivir en forma protocolar en Montevideo. La caída del Pincha con Palmeiras hizo que Barracas Central no clasifique a la…",
+   "link": "https://www.clarin.com/deportes/frio-saludo-juan-sebastian-veron-chiqui-tapia-premiacion-estudiantes-subcampeon-america_0_n7aNF3TesX.html",
+   "date": "2026-11-28T22:56:45+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Los memes de la derrota de Estudiantes ante Palmeiras en la Copa Libertadores: de las cargadas contra Marcos Rojo al duelo Chiqui Tapia-Verón",
+   "summary": "El equipo argentino perdió 1 a 0 en la final y no pudo consagrarse en Montevideo. Las bromas contra el defensor, el incidente con la spidercam y el insólito show de entretiempo.",
+   "link": "https://www.clarin.com/deportes/memes-derrota-estudiantes-palmeiras-copa-libertadores-cargadas-marcos-rojo-duelo-chiqui-tapia-veron_0_Zf8Qie02CA.html",
+   "date": "2026-11-28T22:52:02+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Fernando Muslera anunció su retiro del fútbol tras la derrota de Estudiantes en la final de la Copa Libertadores ante Palmeiras",
+   "summary": "",
+   "link": "https://www.infobae.com/deportes/2026/11/28/fernando-muslera-anuncio-su-retiro-del-futbol-tras-la-derrota-de-estudiantes-en-la-final-de-la-copa-libertadores-ante-palmeiras/",
+   "date": "2026-11-28T22:51:09+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "El fundador de Binance reconoció que la “complacencia” de los líderes de la empresa facilitó el ataque por USD 6.300 millones",
+   "summary": "Changpeng Zhao (CZ) actualmente no tiene cargo directivo, pero continúa siendo el principal accionista de la compañía tras su renuncia en 2023. Durante la Blockchain Week de la que participa Infobae en Tailandia, expuso una mirada crítica y sugirió que el hackeo era prevenible",
+   "link": "https://www.infobae.com/economia/2026/11/28/el-fundador-de-binance-reconocio-que-la-complaciencia-de-los-lideres-de-la-empresa-facilito-el-ataque-por-usd-6300-millones/",
+   "date": "2026-11-28T22:51:01+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "25 fotos de la final de la Copa Libertadores entre Estudiantes de La Plata y Palmeiras",
+   "summary": "Con un estadio Centenario de Montevideo colmado, el Pincha y el Verdao se enfrentaron por el trofeo más importante de América",
+   "link": "https://www.infobae.com/fotos/2026/11/28/25-fotos-de-la-final-de-la-copa-libertadores-entre-estudiantes-de-la-plata-y-palmeiras/",
+   "date": "2026-11-28T22:48:54+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Así quedó la tabla de títulos de la Copa Libertadores tras la coronación de Palmeiras: Brasil superó a Argentina en el listado histórico",
+   "summary": "",
+   "link": "https://www.infobae.com/deportes/2026/11/28/asi-quedo-la-tabla-de-titulos-de-la-copa-libertadores-tras-la-coronacion-de-palmeiras-brasil-supero-a-argentina-en-el-listado-historico/",
+   "date": "2026-11-28T22:48:27+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Las cinco razones por las cuales Javier Milei está delante de una oportunidad, según Ricardo Arriazu",
+   "summary": "El economista subrayó que el Gobierno habría dado marcha atrás un error que frenaba la economía. “Igual, la probabilidad de una corrida es alta”, dijo.",
+   "link": "https://www.clarin.com/economia/razones-javier-milei-delante-oportunidad-ricardo-arriazu_0_UqgmsGQgWQ.html",
+   "date": "2026-11-28T22:45:43+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Palmeiras venció a Estudiantes de La Plata y se consagró campeón de la Copa Libertadores por cuarta vez en su historia",
+   "summary": "El Verdao se impuso 1-0 sobre el Pincha en el estadio Centenario de Uruguay para alcanzar a Flamengo como el equipo brasileño con más conquistas continentales. El Pincha se quedó a las puertas de lograr su quinto título. Ramón Sosa convirtió el gol de la victoria en el inicio…",
    "link": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
-   "date": "2026-11-28T20:22:43+00:00"
+   "date": "2026-11-28T22:44:17+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Cómo quedó la clasificación rumbo al Mundial de Clubes 2029 tras la derrota de Estudiantes de La Plata en la final de la Libertadores",
+   "summary": "El Pincha perdió el pase directo como campeón, pero es el equipo argentino mejor ubicado. Quiénes son los otros aspirantes",
+   "link": "https://www.infobae.com/deportes/2026/11/28/como-quedo-la-clasificacion-rumbo-al-mundial-de-clubes-2029-tras-la-derrota-de-estudiantes-de-la-plata-en-la-final-de-la-libertadores/",
+   "date": "2026-11-28T22:41:10+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "Hadad se bajó de la carrera presidencial por la suspensión de las PASO: “Cambiaron las reglas de juego”",
+   "summary": "El empresario de medios sostuvo que tomó la decisión de no competir en 2027, aunque aclaró que buscará “seguir transformando a la Argentina”",
+   "link": "https://www.lanacion.com.ar/politica/hadad-se-bajo-de-la-carrera-presidencial-por-la-suspension-de-las-paso-cambiaron-las-reglas-de-juego-nid28112026/",
+   "date": "2026-11-28T22:41:05+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Palmeiras campeón de la Copa Libertadores 2026: Estudiantes buscó hasta el final pero se quedó en las puertas de su quinta corona",
+   "summary": "El paraguayo Ramón Sosa marcó el único gol de una final cerrada y le dio al Verdao su cuarta Libertadores. El Pincha reaccionó demasiado tarde, buscó el empate con más corazón que fútbol y terminó despedido con aplausos por sus 25.000 hinchas en Montevideo.",
+   "link": "https://www.clarin.com/deportes/palmeiras-campeon-copa-libertadores-2026-estudiantes-busco-final-quedo-puertas-quinta-corona_0_YS0ORRXz2E.html",
+   "date": "2026-11-28T22:37:13+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Los casi 40 millones de dólares que embolsó Palmeiras por ganar la Copa Libertadores: cuánto dinero acumuló Estudiantes de La Plata",
+   "summary": "El conjunto brasileño conquistó su cuarto trofeo continental y además aseguró su clasificación a la Recopa Sudamericana y Mundial de Clubes",
+   "link": "https://www.infobae.com/deportes/2026/11/28/los-casi-40-millones-de-dolares-que-embolso-palmeiras-por-ganar-la-copa-libertadores-cuanto-dinero-acumulo-estudiantes-de-la-plata/",
+   "date": "2026-11-28T22:31:12+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Por qué el animal más rápido del mundo podría ampliar su territorio un 74%",
+   "summary": "Un estudio proyectó que las nuevas condiciones de temperatura y lluvias en Reino Unido producto del cambio climático favorecerían al halcón peregrino, aunque otras rapaces perderían áreas aptas para reproducirse",
+   "link": "https://www.infobae.com/america/medio-ambiente/2026/11/28/por-que-el-animal-mas-rapido-del-mundo-podria-ampliar-su-territorio-un-74/",
+   "date": "2026-11-28T22:22:20+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Cuándo se juega la Recopa Sudamericana 2026 entre Boca y Palmeiras",
+   "summary": "El Xeneize, campeón de la Copa Sudamericana, enfrentará al Verdao, ganador de la Libertadores, en una serie de ida y vuelta durante febrero de 2027. El primer partido será en la Bombonera y la revancha se disputará en San Pablo. Los horarios todavía no fueron informados.",
+   "link": "https://www.clarin.com/deportes/juega-recopa-sudamericana-2026-boca-palmeiras_0_PUUk2eVRD4.html",
+   "date": "2026-11-28T22:14:17+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "“Queremos ser parte de la solución”, dijo Félix Ulloa sobre despliegue militar de El Salvador en Haití",
+   "summary": "El vicepresidente afirmó que la movilización se financia con recursos del Estado salvadoreño y destacó el apoyo logístico de República Dominicana para el traslado de tropas y equipos",
+   "link": "https://www.infobae.com/el-salvador/2026/11/28/queremos-ser-parte-de-la-solucion-dijo-felix-ulloa-sobre-despliegue-militar-de-el-salvador-en-haiti/",
+   "date": "2026-11-28T22:09:53+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "Tras el fallo adverso en el Tribunal del Mar, el oficialismo apura el tratamiento de la ley de Malvinas en Diputados",
+   "summary": "Después del pedido del Presidente, el titular de la Cámara baja, Martín Menem, buscará aprobar el proyecto la semana próxima; el asesor Santiago Caputo afirmó que seguir dilatando el debate “roza la traición a la Patria”",
+   "link": "https://www.lanacion.com.ar/politica/tras-el-fallo-adverso-en-el-tribunal-del-mar-el-oficialismo-apura-el-tratamiento-de-la-ley-de-nid28112026/",
+   "date": "2026-11-28T22:06:50+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Palmeiras campeón de la Copa Libertadores: Brasil desplazó a la Argentina entre los máximos ganadores después de 58 años",
+   "summary": "El Verdao derrotó 1-0 a Estudiantes en Montevideo, gracias al gol del paraguayo Ramón Sosa. Los clubes brasileños llegaron a 26 títulos y superaron a los argentinos, con 25. Además, prolongaron a ocho ediciones consecutivas su dominio en el torneo.",
+   "link": "https://www.clarin.com/deportes/palmeiras-campeon-copa-libertadores-brasil-desplazo-argentina-maximos-ganadores-despues-58-anos_0_YtiHhQ6CsB.html",
+   "date": "2026-11-28T22:06:50+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "Milei dijo que \"no tiene ningún interés\" en ser invitado a la asunción de Lula en Brasil",
+   "summary": "El presidente de Argentina sostuvo también que, aunque no felicitaría al presidente del gobierno de España, Pedro Sánchez, si mañana logra un triunfo electoral, el vínculo entre ambas naciones supera las diferencias entre sus líderes",
+   "link": "https://www.infobae.com/politica/2026/11/28/milei-dijo-que-no-tiene-ningun-interes-en-ser-invitado-a-la-asuncion-de-lula-en-brasil/",
+   "date": "2026-11-28T21:58:57+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "\"De un modo u otro, los vamos a frenar\": la estrategia del Gobierno para detener Sea Lion pese al fallo del Tribunal del Mar",
+   "summary": "El organismo con sede en Hamburgo rechazó por 18 votos contra 3 las medidas provisionales pedidas por Buenos Aires, pero el Gobierno ya anticipó los próximos pasos del arbitraje y mantiene una ofensiva paralela de sanciones, denuncias penales y presión diplomática",
+   "link": "https://www.infobae.com/politica/2026/11/28/de-un-modo-u-otro-los-vamos-a-frenar-la-estrategia-del-gobierno-para-detener-sea-lion-pese-al-fallo-del-tribunal-del-mar/",
+   "date": "2026-11-28T21:56:56+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Daniel Hadad descartó ser candidato a presidente en 2027 y criticó al Gobierno por el proyecto para suspender las PASO",
+   "summary": "El empresario sostuvo que el cambio de las reglas electorales le impide construir un partido político nacional en el tiempo que resta hasta las elecciones. También cuestionó a sectores del peronismo, rechazó la conformación de un frente anti Milei y aseguró que mantiene…",
+   "link": "https://www.clarin.com/politica/daniel-hadad-descarto-candidato-presidente-2027-critico-gobierno-proyecto-suspender-paso_0_OFcsIroxcH.html",
+   "date": "2026-11-28T21:45:05+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "El Gobierno anunció nuevas sanciones contra accionistas de Navitas tras el rechazo del Tribunal del Mar por el petróleo de Malvinas",
+   "summary": "La medida se dirige a fondos vinculados con la petrolera que participa en Sea Lion, por presuntas violaciones a la Ley 26.659 sobre actividades hidrocarburíferas no autorizadas en la plataforma continental argentina. Ya son más de 65 las compañías y proveedores sancionados",
+   "link": "https://www.infobae.com/politica/2026/11/28/el-gobierno-anuncio-nuevas-sanciones-contra-accionistas-de-navitas-tras-el-rechazo-del-tribunal-del-mar-por-el-petroleo-de-malvinas/",
+   "date": "2026-11-28T21:40:49+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "José Luis Manzano se asocia con Daniel Hadad y compra una parte de la operación internacional de Infobae",
+   "summary": "Ingresó como accionista minoritario, con el 20% de las acciones en las filiales de España y Perú. La operación no incluye al portal de noticias en Argentina. El acuerdo contempla que Hadad siga al frente de Infobae.",
+   "link": "https://www.clarin.com/politica/jose-luis-manzano-asocia-daniel-hadad-compra-parte-operacion-internacional-infobae_0_DYgTGDeelo.html",
+   "date": "2026-11-28T21:35:35+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Mauricio Macri estrena documental y tiende un puente con la Rosada: Karina Milei y Patricia Bullrich, invitadas estrella",
+   "summary": "También irán ministros nacionales, su primo jefe de Gobierno y reaparece Marcos Peña. \"Se explora una alianza política\", dijeron cerca de la jefa de senadores de LLA.",
+   "link": "https://www.clarin.com/politica/mauricio-macri-estrena-documental-tiende-puente-rosada-karina-milei-patricia-bullrich-invitadas-estrella_0_jVG456WZXW.html",
+   "date": "2026-11-28T21:31:47+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Cardenal Víctor Manuel Fernández: “Las grandes líneas de pensamiento y las opciones de Francisco siguen presentes en el papa León”",
+   "summary": "Una charla con el Prefecto del Dicasterio para la Doctrina de la Fe de la Santa Sede, número tres en la jerarquía del Vaticano, sobre el libro que publicó con pensamientos íntimos del Papa Francisco, entre otros temas.",
+   "link": "https://www.clarin.com/opinion/cardenal-victor-manuel-fernandez-las-grandes-lineas-pensamiento-opciones-francisco-siguen-presentes-papa-leon_0_WR43ue6Cm8.html",
+   "date": "2026-11-28T21:31:41+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "Fuerte crítica a las políticas pesquera y naval del gobierno en la botadura de un buque en Mar del Plata",
+   "summary": "Ambos sectores rechazan iniciativas del ministro de Desregulación, Federico Sturzenegger, como desregular el cabotaje marítimo y licitar los derechos de pesca. Críticas al Consejo Federal Pesquero, en el que ayer Diego Santilli designó a un nuevo representante oficial",
+   "link": "https://www.infobae.com/economia/2026/11/28/fuerte-critica-a-las-politicas-pesquera-y-naval-del-gobierno-en-la-botadura-de-un-buque-en-mar-del-plata/",
+   "date": "2026-11-28T21:28:26+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "Argentina quedó fuera del top 100 de proyección de crecimiento económico en 2026 del FMI",
+   "summary": "El país se ubica en el puesto 127 sobre 191 países. Las consultoras privadas esperan un desempeño aún más débil, que podría hacerlo retroceder otras 30 posiciones",
+   "link": "https://www.infobae.com/economia/2026/11/28/argentina-quedo-fuera-del-top-100-de-proyeccion-de-crecimiento-economico-en-2026-del-fmi/",
+   "date": "2026-11-28T21:12:00+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "\"¿Qué es más peligroso, estar aquí o en México o Brasil?\": la polémica frase del presidente de la FIA captada en pleno pitlane de Qatar",
+   "summary": "Mohammed Ben Sulayem sorprendió con esa pregunta dirigida a George Russell y Lando Norris después de la clasificación en Lusail. El comentario, realizado entre risas, generó controversia por la comparación, con la seguridad en Medio Oriente bajo la lupa por el conflicto bélico.",
+   "link": "https://www.clarin.com/deportes/peligroso-mexico-brasil-polemica-frase-presidente-fia-captada-pleno-pitlane-qatar_0_VXMgLIqCbF.html",
+   "date": "2026-11-28T21:08:26+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Mujeres en El Salvador enfrentan una de las coberturas de pensiones más bajas de la región",
+   "summary": "A pesar de que la ley permite el retiro a los 55 años, el empleo informal y las brechas salariales restringen el beneficio para la mayoría de las trabajadoras del país",
+   "link": "https://www.infobae.com/el-salvador/2026/11/28/mujeres-en-el-salvador-enfrentan-una-de-las-coberturas-de-pensiones-mas-bajas-de-la-region/",
+   "date": "2026-11-28T21:05:09+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "El Gobierno anunció que ya hay más de 65 empresas y personas sancionadas por operar en Malvinas",
+   "summary": "Inició nuevos procedimientos contra cinco sujetos por su participación accionaria en Navitas Petroleum, la empresa involucrada con actividades de explotación hidrocarburífera ilegales",
+   "link": "https://www.lanacion.com.ar/politica/el-gobierno-anuncio-que-ya-hay-mas-de-65-empresas-y-personas-sancionadas-por-operar-en-malvinas-nid28112026/",
+   "date": "2026-11-28T21:03:41+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "Con críticas a Milei, el gobierno de Axel Kicillof rechazó el fallo del Tribunal del Mar por Malvinas",
+   "summary": "El ministro de Gobierno bonaerense, Carlos Bianco, advirtió que la convalidación de tareas petroleras británicas en el Atlántico Sur quebranta normativas internacionales y pone en peligro la seguridad regional",
+   "link": "https://www.infobae.com/politica/2026/11/28/con-criticas-a-milei-el-gobierno-de-axel-kicillof-rechazo-el-fallo-del-tribunal-del-mar-por-malvinas/",
+   "date": "2026-11-28T20:56:55+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "F1 GP de Catar: horarios de la carrera, cómo y dónde ver la Fórmula 1",
+   "summary": "Tras una gran actuación de Mercedes, Russell se quedó con la pole position. Colapinto largará desde el puesto 14 en el Gran Premio de Qatar.",
+   "link": "https://www.clarin.com/deportes/f1-gp-catar-horarios-carrera-ver-formula-1_0_gI0iqSx6Nx.html",
+   "date": "2026-11-28T20:52:03+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "50 años del Parlamento cubano: vacantes sin aclarar, renuncias de dirigentes y un 84% de ciudadanos que lo rechaza",
+   "summary": "El Parlamento celebrará su octava reunión ordinaria en medio de vacantes no explicadas, dimisiones de figuras clave y un déficit fiscal que el gobierno elevó un 85% para 2026",
+   "link": "https://www.infobae.com/cuba/2026/11/28/50-anos-del-parlamento-cubano-vacantes-sin-aclarar-renuncias-de-dirigentes-y-un-84-de-ciudadanos-que-lo-rechaza/",
+   "date": "2026-11-28T20:49:42+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Cuba encabeza un índice sobre restricciones a la libertad de asociación con 95.5 puntos sobre 100",
+   "summary": "La investigación de Carolina Barrero analiza normas que exigen autorización estatal, limitan la financiación y contemplan castigos para entidades no registradas",
+   "link": "https://www.infobae.com/cuba/2026/11/28/cuba-encabeza-un-indice-sobre-restricciones-a-la-libertad-de-asociacion-con-955-puntos-sobre-100/",
+   "date": "2026-11-28T20:49:20+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "Un Milei \"furioso\" por el \"fracaso\" argentino: la reacción de los medios británicos tras el fallo del Tribunal del Mar",
+   "summary": "Por 18 votos contra 3, el organismo rechazó el pedido argentino de frenar la explotación petrolera en las Malvinas. La prensa británica lo reflejó como un triunfo del Reino Unido",
+   "link": "https://www.infobae.com/politica/2026/11/28/un-milei-furioso-por-el-fracaso-argentino-la-reaccion-de-los-medios-britanicos-tras-el-fallo-del-tribunal-del-mar/",
+   "date": "2026-11-28T20:42:28+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "El Gobierno de Milei anunció más sanciones por la explotación petrolera en Malvinas luego del fallo adverso en Hamburgo",
+   "summary": "Este sábado se iniciaron actuaciones contra cinco accionistas de la empresa Navitas Petroleum LP. Ya son más de 65 las compañías y proveedores sancionados.",
+   "link": "https://www.clarin.com/politica/reves-tribunal-internacional-mar-gobierno-milei-anuncio-sanciones-explotacion-petrolera-malvinas_0_Ohrdwuk53i.html",
+   "date": "2026-11-28T20:38:16+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "La crisis Milei-Lula llega al Congreso: un senador brasileño visita a la oposición argentina y no verá al Gobierno",
+   "summary": "Nelsinho Trad, titular de la Comisión de Relaciones Exteriores del Senado de Brasil, llega a Buenos Aires en el peor momento bilateral desde que Milei asumió. El oficialismo rechazó participar y la Cancillería asegura que no tiene nada en agenda.",
+   "link": "https://www.infobae.com/politica/2026/11/28/la-crisis-milei-lula-llega-al-congreso-un-senador-brasileno-visita-a-la-oposicion-argentina-y-el-gobierno-no-lo-vera/",
+   "date": "2026-11-28T20:35:33+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Tras el revés ante el Tribunal del Mar, el oficialismo busca acelerar la aprobación de la Ley Malvinas",
+   "summary": "El proyecto ya tiene dictamen, pero había quedado afuera del temario de la última sesión. Después del reclamo de Milei, intentarán que se discuta la próxima semana.",
+   "link": "https://www.clarin.com/politica/reves-tribunal-mar-oficialismo-busca-acelerar-aprobacion-ley-malvinas_0_NqhdqLTUsI.html",
+   "date": "2026-11-28T20:31:09+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "Pese a su alineamiento con Vox, en el Gobierno descuentan que Milei buscará acercarse a Núñez Feijóo si el PP gana en España",
+   "summary": "Enfrentado con Pedro Sánchez, el Presidente apuesta a capitalizar un triunfo de la derecha en las elecciones de este domingo; la alianza con Abascal y el vínculo distante con el gran favorito",
+   "link": "https://www.lanacion.com.ar/politica/pese-al-alineamiento-con-vox-en-el-gobierno-descuentan-que-milei-buscara-acercarse-a-nunez-feijoo-si-nid28112026/",
+   "date": "2026-11-28T20:27:37+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Suspensión de las PASO: el PJ prepara su tercera cumbre con Massa, Máximo y Kicillof y quiere dar el golpe en Diputados",
+   "summary": "Será antes del 16 de diciembre, cuando se votaría la Reforma Política en la Cámara baja. Gerardo Zamora ya ofreció recibir a los dirigentes en Santiago del Estero. En paralelo, surgen diferencias sobre cómo hacer una eventual interna si no hay primarias obligatorias.",
+   "link": "https://www.clarin.com/politica/suspension-paso-pj-prepara-tercera-cumbre-massa-maximo-kicillof-quiere-dar-golpe-diputados_0_Saslugpirn.html",
+   "date": "2026-11-28T20:18:23+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Después del fallo de la mansión de Pilar, la Cámara de Casación tiene otra causa clave contra los jefes de la AFA",
+   "summary": "El tribunal que fue duramente criticado por la Corte Suprema tiene para resolver planteos de Tapia y Toviggino. Es en la causa en la que están procesados por la retención de aportes. Qué jueces intervendrán y cuál es el futuro de Rafecas.",
+   "link": "https://www.clarin.com/politica/despues-fallo-mansion-pilar-camara-casacion-causa-clave-jefes-afa_0_ZIQj2feqEU.html",
+   "date": "2026-11-28T20:14:48+00:00"
   },
   {
    "category": "Argentina",
@@ -26,20 +578,12 @@
    "date": "2026-11-28T20:07:54+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "Con críticas a Milei, el gobierno de Axel Kicillof rechazó el fallo del Tribunal del Mar por Malvinas",
-   "summary": "El ministro de Gobierno bonaerense, Carlos Bianco, advirtió que la convalidación de tareas petroleras británicas en el Atlántico Sur quebranta normativas internacionales y pone en peligro la seguridad regional",
-   "link": "https://www.infobae.com/politica/2026/11/28/con-criticas-a-milei-el-gobierno-de-axel-kicillof-rechazo-el-fallo-del-tribunal-del-mar-por-malvinas/",
-   "date": "2026-11-28T20:07:10+00:00"
-  },
-  {
    "category": "Deportes",
-   "source": "Olé",
-   "title": "EN VIVO: Estudiantes y Palmeiras chocan en Montevideo por la Copa Libertadores 2026",
-   "summary": "Comenzó la acción en el Centenario: el Pincha va por su quinta conquista, mientras que el Verdao busca levantar el trofeo por cuarta vez. Seguilo en Olé.",
-   "link": "https://www.ole.com.ar/futbol-internacional/libertadores/estudiantes-vs-palmeiras-partido-final-copa-libertadores-2026-minuto-minuto-vivo_0_H3UTtA9g0E.html",
-   "date": "2026-11-28T20:04:00+00:00"
+   "source": "Clarín Deportes",
+   "title": "Colapinto quedó 14° en la clasificación del GP de Qatar y preocupado por su Alpine: \"Estamos lejos de lo que esperábamos\"",
+   "summary": "Tras el alentador 6to puesto en Las Vegas, el argentino volvió a sufrir las limitaciones de su equipo. Largará 14° en Lusail, donde este domingo se disputa la penúltima carrera del año en la Fórmula 1. Admitió que la escudería no encuentra el rendimiento que esperaba para…",
+   "link": "https://www.clarin.com/deportes/colapinto-floja-clasificacion-gp-qatar-preocupa-alpine-lejos-esperabamos_0_N4l3qTSjNK.html",
+   "date": "2026-11-28T20:05:23+00:00"
   },
   {
    "category": "Tecnología",
@@ -50,116 +594,12 @@
    "date": "2026-11-28T20:00:23+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Videos: el color de la previa, la caravana Pincha y lo mejor de la final de la Libertadores",
-   "summary": "Lo mejor del encuentro entre Estudiantes y Palmeiras en la gran definición del Centenario.",
-   "link": "https://www.ole.com.ar/futbol-internacional/libertadores/libertadores-final-estudiantes-palmeiras-videos-goles-jugadas_0_BuhRylz16B.html",
-   "date": "2026-11-28T19:59:32+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Franco Colapinto no tuvo una buena clasificación y largará 14° el Gran Premio de Qatar de Fórmula 1",
-   "summary": "Alpine no tuvo un buen rendimiento en Lusail y los dos pilotos del equipo comenzarán la cita del domingo en el medio del pelotón",
-   "link": "https://www.infobae.com/deportes/2026/11/28/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-qatar-de-formula-1-hora-tv-y-lo-que-hay-que-saber/",
-   "date": "2026-11-28T19:57:07+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "“El auto no va”: el análisis más crudo de Franco Colapinto tras una decepcionante clasificación en el Gran Premio de Qatar de Fórmula 1",
-   "summary": "El piloto argentino largará desde la 14ª posición en el circuito de Lusail. “Cambiamos un montón de cosas, pero está costando”, afirmó",
-   "link": "https://www.infobae.com/deportes/2026/11/28/el-auto-no-va-el-analisis-mas-crudo-de-franco-colapinto-tras-una-decepcionante-clasificacion-en-el-gran-premio-de-qatar-de-formula-1/",
-   "date": "2026-11-28T19:55:43+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Sube a ocho la cifra de muertos en Honduras tras la caída de un autobús en el sector de la Cuesta de la Virgen",
-   "summary": "Los pasajeros heridos fueron trasladados al Hospital Santa Teresa de Comayagua, mientras los equipos de emergencia continuaban las labores de rescate en la Cuesta de la Virgen. El autobús de la empresa Carolina cubría la ruta entre Tegucigalpa y La Esperanza.",
-   "link": "https://www.infobae.com/honduras/2026/11/28/honduras-sube-a-ocho-la-cifra-de-muertos-tras-caer-un-autobus-a-un-abismo-en-la-carretera-ca-5/",
-   "date": "2026-11-28T19:52:56+00:00"
-  },
-  {
    "category": "Argentina",
-   "source": "Infobae",
-   "title": "La crisis Milei-Lula llega al Congreso: un senador brasileño visita a la oposición argentina y el Gobierno no lo verá",
-   "summary": "Nelsinho Trad, titular de la Comisión de Relaciones Exteriores del Senado de Brasil, llega a Buenos Aires en el peor momento bilateral desde que Milei asumió. El oficialismo rechazó participar y la Cancillería asegura que no tiene nada en agenda.",
-   "link": "https://www.infobae.com/politica/2026/11/28/la-crisis-milei-lula-llega-al-congreso-un-senador-brasileno-visita-a-la-oposicion-argentina-y-el-gobierno-no-lo-vera/",
-   "date": "2026-11-28T19:47:16+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Guatemala celebra avances en atención al VIH mientras los casos nuevos no ceden en 2026",
-   "summary": "El 44% de las personas con VIH llega a los servicios con una infección avanzada. Las autoridades vincularon la detección tardía con la baja asistencia masculina a los tamizajes, que fue de 17,5% en el país y descendió a 6,8% en Quiché, según el balance difundido en noviembre",
-   "link": "https://www.infobae.com/guatemala/2026/11/28/guatemala-celebra-avances-en-atencion-al-vih-mientras-los-casos-nuevos-no-ceden-en-2026/",
-   "date": "2026-11-28T19:41:40+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Detienen nuevamente al médico Polanco Sanz por otra denuncia de presunta agresión sexual en República Dominicana",
-   "summary": "El médico estaba bajo garantía económica de 300 mil pesos, impedimento de salida y presentación periódica por un expediente anterior; la Fiscalía aún no informó si pedirá medidas de coerción por la nueva acusación",
-   "link": "https://www.infobae.com/republica-dominicana/2026/11/28/detienen-nuevamente-al-medico-polanco-sanz-por-otra-denuncia-de-presunta-agresion-sexual-en-republica-dominicana/",
-   "date": "2026-11-28T19:41:23+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "El Salvador, Costa Rica y Panamá fortalecen la inteligencia epidémica con capacitación de la OPS",
-   "summary": "Un taller regional de dos días enseñó el uso de un programa de información geográfica para detectar brotes, elaborar mapas de riesgo y orientar recursos durante emergencias de salud en América Latina y el Caribe",
-   "link": "https://www.infobae.com/el-salvador/2026/11/28/el-salvador-costa-rica-y-panama-fortalecen-la-inteligencia-epidemica-con-capacitacion-de-la-ops/",
-   "date": "2026-11-28T19:41:14+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Condenan a 81 años de prisión a un hombre por abusar sexualmente de cinco menores en Panamá",
-   "summary": "Los hechos ocurrieron entre diciembre de 2025 y mayo de 2026 en la comarca Guna Yala, donde las denuncias contra la libertad e integridad sexual aumentaron un 46%.",
-   "link": "https://www.infobae.com/panama/2026/11/28/condenan-a-81-anos-de-prision-a-un-hombre-por-abusar-sexualmente-de-cinco-menores-en-panama/",
-   "date": "2026-11-28T19:41:04+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Asesinan a exagente de la Policía Nacional de Honduras: era padre de subinspector acribillado en septiembre",
-   "summary": "José Armando Pinto Bobadilla fue atacado a tiros cuando salió de su vivienda en el municipio de Las Flores. Su hijo, también identificado como José Armando Pinto, murió junto a un menor de edad en otro atentado armado ocurrido en septiembre de 2026.",
-   "link": "https://www.infobae.com/honduras/2026/11/28/asesinan-a-exagente-de-la-policia-nacional-de-honduras-era-padre-de-subinspector-acribillado-en-septiembre/",
-   "date": "2026-11-28T19:40:37+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Colapinto la ve difícil en Qatar: \"Es un fin de semana bastante negro\"",
-   "summary": "El argentino se clasificó 14° y volvió a transmitir su incomodidad con el Alpine, que no le encuentra la vuelta al trazado de Lusail.",
-   "link": "https://www.ole.com.ar/autos/franco-colapinto-qatar-f1-fin-semana-negro_0_AfZASCv5PO.html",
-   "date": "2026-11-28T19:38:03+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Intensas lluvias en el oriente de Cuba dejan 50 viviendas inundadas y unos 2,000 evacuados en Granma",
-   "summary": "El desbordamiento de varios afluentes en Granma anegó decenas de inmuebles familiares, mientras los partes meteorológicos prevén que persistirá la humedad con precipitaciones dispersas sobre el territorio este",
-   "link": "https://www.infobae.com/cuba/2026/11/28/intensas-lluvias-en-el-oriente-de-cuba-dejan-50-viviendas-inundadas-y-unos-2000-evacuados-en-granma/",
-   "date": "2026-11-28T19:36:31+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Problemas en el ingreso de los hinchas de Estudiantes al Centenario: \"La gente no podía respirar\"",
-   "summary": "En la entrada de los fanáticos del Pincha se armó un cuello de botella para evitar que ingrese gente sin entrada. Hay desmayados y mucho malestar.",
-   "link": "https://www.ole.com.ar/estudiantes/estudiantes-problemas-ingreso-hinchas-operativo-malestar-policia_0_SOlNvxLvtY.html",
-   "date": "2026-11-28T19:31:13+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "EEUU registra un mínimo histórico de consumo de alcohol, pero crecen las ventas de cócteles en lata",
-   "summary": "Los datos de dos mediciones independientes muestran cambios simultáneos en los hábitos de los estadounidenses y en las preferencias de compra dentro de la industria de bebidas",
-   "link": "https://www.infobae.com/estados-unidos/2026/11/28/eeuu-registra-un-minimo-historico-de-consumo-de-alcohol-pero-crecen-las-ventas-de-cocteles-en-lata/",
-   "date": "2026-11-28T19:30:57+00:00"
+   "source": "Clarín",
+   "title": "Milei habló tras el desplante de Lula para la jura en Brasil y anticipó que no felicitará a Pedro Sánchez si gana en España",
+   "summary": "\"No tengó ningún interés en que me invite\", dijo sobre el presidente brasileño. También mandó un mensaje antes de las elecciones españolas.",
+   "link": "https://www.clarin.com/politica/milei-hablo-desplante-lula-jura-brasil-interes-invite_0_X1aDXkWlk3.html",
+   "date": "2026-11-28T19:38:20+00:00"
   },
   {
    "category": "Internacional",
@@ -178,44 +618,12 @@
    "date": "2026-11-28T19:25:48+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "La postura de Cruzeiro para liberar a Gabriel Rojas, pretendido por Racing",
-   "summary": "El lateral tiene el deseo de regresar a la Argentina y el club brasileño maneja una opción para que la Academia pueda repatriarlo en este mercado de pases.",
-   "link": "https://www.ole.com.ar/racing/racing-gabriel-rojas-cruzeiro_0_RZBrJzS29u.html",
-   "date": "2026-11-28T19:23:59+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "La Nación",
    "title": "Milei dijo “no tener interés” en ir a la jura de Lula y lo calificó de “ladrón” y “corrupto”",
    "summary": "El Presidente apuntó contra su par brasileño luego de que el vecino país retirara definitivamente al embajador en Buenos Aires",
    "link": "https://www.lanacion.com.ar/politica/milei-dijo-no-tener-interes-en-ir-a-la-jura-de-lula-y-lo-califico-de-ladron-y-corrupto-nid28112026/",
    "date": "2026-11-28T19:23:22+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Así quedó la parrilla del GP de Qatar de Fórmula 1",
-   "summary": "En la penúltima ronda de la Máxima, Russell largará desde la pole, mientras que Colapinto lo hará desde el 14° cajón. Mirá la grilla de partida para la carrera del domingo.",
-   "link": "https://www.ole.com.ar/autos/quedo-parrilla-gp-qatar-formula-1-franco-colapinto-hora-larga-carrera_0_ZMnA54gKT7.html",
-   "date": "2026-11-28T19:16:53+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Los 10 mejores nocauts del legendario Roberto “Mano de Piedra” Durán",
-   "summary": "El mítico boxeador panameño logró 70 de sus 103 triunfos por la vía rápida",
-   "link": "https://www.infobae.com/deportes/2026/11/28/los-10-mejores-nocauts-del-legendario-roberto-mano-de-piedra-duran/",
-   "date": "2026-11-28T19:14:23+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "El Niño amenaza con prolongar la sequía en la Amazonía y elevar el riesgo de incendios hasta 2027",
-   "summary": "Brasil registró 17.923 focos de calor en noviembre, un 42% por encima de la media histórica. El humo afectó la calidad del aire en Manaos y especialistas alertan que la falta de lluvias puede agravar el escenario durante los próximos meses",
-   "link": "https://www.infobae.com/america/medio-ambiente/2026/11/28/el-nino-amenaza-con-prolongar-la-sequia-en-la-amazonia-y-elevar-el-riesgo-de-incendios-hasta-2027/",
-   "date": "2026-11-28T19:04:57+00:00"
   },
   {
    "category": "Tecnología",
@@ -226,44 +634,12 @@
    "date": "2026-11-28T19:00:23+00:00"
   },
   {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Costa Rica registra 3,506 casos de varicela con mayor riesgo en menores de cinco años",
-   "summary": "El Ministerio de Salud reporta 3,506 casos acumulados de varicela en Costa Rica en lo que va de 2026, evidenciando un aumento del 7.2 % respecto al año pasado y un mayor riesgo proporcional de contagio en bebés menores de un año y niños de uno a cuatro años",
-   "link": "https://www.infobae.com/costa-rica/2026/11/28/costa-rica-registra-3506-casos-de-varicela-con-mayor-riesgo-en-menores-de-cinco-anos/",
-   "date": "2026-11-28T18:54:01+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "El gol de Julián Álvarez en el triunfo de Atlético de Madrid y la mala racha que empieza a torcer",
-   "summary": "La Araña marcó contra Elche su segundo gol en la Liga de España. Ya venía de festejar en la semana por Champions.",
-   "link": "https://www.ole.com.ar/futbol-internacional/espana/julian-alvarez-atletico-madrid-gol-liga-espana_0_NkeX6zt1pG.html",
-   "date": "2026-11-28T18:43:12+00:00"
-  },
-  {
    "category": "Tecnología",
    "source": "Xataka",
    "title": "Alemania bate el récord de velocidad de un dron con batería: 727 km/h para probar cómo cazar drones a reacción",
    "summary": "Más de 200 metros en solo un segundo: esa es, traducida a unidades más comparable, la velocidad de 727 km/h que según Quantum Systems ha alcanzado su dron Apex Recordhunter estableciendo así un récord de vuelo con batería. La cifra supera la velocidad que Ukrainska Pravda…",
    "link": "https://www.xataka.com/magnet/alemania-bate-record-velocidad-dron-bateria-727-km-h-para-probar-como-cazar-drones-a-reaccion",
    "date": "2026-11-28T18:34:21+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Más de 300 hondureños denuncian estafas con falsas visas de trabajo a Estados Unidos",
-   "summary": "La Dirección General de Protección al Consumidor atribuyó los casos a anuncios en redes sociales y WhatsApp que ofrecían visados laborales inexistentes a cambio de anticipos para supuestos trámites migratorios.",
-   "link": "https://www.infobae.com/honduras/2026/11/28/mas-de-300-hondurenos-denuncian-estafas-con-falsas-visas-de-trabajo-a-estados-unidos/",
-   "date": "2026-11-28T18:32:35+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Panamá celebra 205 años de su independencia de España, una emancipación que se logró sin librar una batalla",
-   "summary": "La crisis económica, las aspiraciones de los comerciantes istmeños y el avance de los movimientos libertadores en Sudamérica impulsaron la ruptura con la Corona.",
-   "link": "https://www.infobae.com/panama/2026/11/28/panama-celebra-205-anos-de-su-independencia-de-espana-una-emancipacion-que-se-logro-sin-librar-una-batalla/",
-   "date": "2026-11-28T18:31:58+00:00"
   },
   {
    "category": "Economía",
@@ -282,14 +658,6 @@
    "date": "2026-11-28T18:16:00+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "River Plate buscará pisar fuerte ante Instituto en Córdoba para meterse en las semifinales del Clausura: hora, TV y posibles formaciones",
-   "summary": "El Millonario quiere dar otro paso en el certamen: arrancará a las 22 en Alta Córdoba (televisará ESPN Premium)",
-   "link": "https://www.infobae.com/deportes/2026/11/28/river-plate-buscara-pisar-fuerte-ante-instituto-en-cordoba-para-meterse-en-las-semifinales-del-clausura-hora-tv-y-posibles-formaciones/",
-   "date": "2026-11-28T18:01:34+00:00"
-  },
-  {
    "category": "Tecnología",
    "source": "Xataka",
    "title": "Llenamos la cesta en el móvil y pagamos en el ordenador: la ciencia acaba de descubrir que el problema no es la pantalla, sino tu cerebro",
@@ -306,60 +674,12 @@
    "date": "2026-11-28T18:00:00+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Los 11 que eligieron los hinchas de River para los cuartos de final ante Instituto",
-   "summary": "Los fanáticos armaron la formación que consideran que debería poner Ponzio para vencer a la Gloria y acceder a las semifinales del Clausura. Mirá.",
-   "link": "https://www.ole.com.ar/river-plate/11-formacion-eligieron-hinchas-river-instituto-torneoclausura_0_gWcMpwB2aD.html",
-   "date": "2026-11-28T17:52:01+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Los Pumas ante Escocia: el desafío de cerrar el año con señales de evolución en Twickenham",
-   "summary": "Tras un año irregular con pasajes de buen rugby pero demasiadas dificultades para sostenerlos, Contepomi juega su última carta en 2026 El scrum mostró señales de recuperación, pero la indisciplina, la inconsistencia y los problemas en el punto de encuentro siguen siendo…",
-   "link": "https://www.clarin.com/deportes/pumas-escocia-desafio-cerrar-ano-senales-evolucion-twickenham_0_FBcP7kaVtf.html",
-   "date": "2026-11-28T17:46:43+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "El devastador incendio en una propiedad de la leyenda de la NBA Chris Bosh valuada en más de 4 millones de dólares",
-   "summary": "Seis departamentos de bomberos participaron del operativo en Texas, mientras los inspectores locales investigan el origen de los dos focos",
-   "link": "https://www.infobae.com/deportes/2026/11/28/el-devastador-incendio-en-una-propiedad-de-la-leyenda-de-la-nba-chris-bosh-valuada-en-mas-de-4-millones-de-dolares/",
-   "date": "2026-11-28T17:41:52+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Otro cachetazo para el Manchester United de Pochettino: fue goleado 4-0 en Old Trafford y sigue en zona de descenso de la Premier League",
-   "summary": "En el tercer partido del entrenador argentino en el banco de suplentes, los Diablos Rojos cayeron de local contra Brentford por la 12ª fecha del torneo inglés",
-   "link": "https://www.infobae.com/deportes/2026/11/28/otro-cachetazo-para-el-manchester-united-de-pochettino-fue-goleado-4-0-en-old-trafford-y-sigue-en-zona-de-descenso-de-la-premier-league/",
-   "date": "2026-11-28T17:39:29+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Rosario Central vs. Barracas, por el Torneo Clausura 2026: formaciones, horario, TV y árbitro",
-   "summary": "El Canalla de Ángel Di María, uno de los equipos más goleadores del campeonato, recibe al Guapo en Arroyito por los cuartos de final.",
-   "link": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-barracas-torneo-clausura-hora-ver-tv-online-formaciones_0_MBjH969OOH.html",
-   "date": "2026-11-28T17:34:07+00:00"
-  },
-  {
    "category": "Tecnología",
    "source": "Xataka",
    "title": "La Séptima es el doomscrolling progre definitivo",
    "summary": "La Séptima está rozando audiencias inauditas para un canal en abierto que lleva apenas tres semanas en emisiones, y el motivo es evidente. Ha llegado en un momento de polarización política extrema en la sociedad española, justo cuando más rinde la información política (ocho…",
    "link": "https://www.xataka.com/opinion/septima-doomscrolling-progre-definitivo",
    "date": "2026-11-28T17:30:21+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Crisis total en el Manchester United de Pochettino: papelón ante Brentford en Old Trafford y puesto de descenso",
-   "summary": "La visita se impuso por 4-0 en el mítico estadio. Con este tropiezo, el elenco de Manchester suma diez compromisos sin ganar en el certamen local y se mantiene en el penúltimo escalón de la tabla.",
-   "link": "https://www.clarin.com/deportes/crisis-total-manchester-united-pochettino-papelon-brentford-old-trafford-puesto-descenso_0_lO8YrkK62C.html",
-   "date": "2026-11-28T17:29:17+00:00"
   },
   {
    "category": "Argentina",
@@ -371,27 +691,11 @@
   },
   {
    "category": "Argentina",
-   "source": "Clarín",
-   "title": "Tribunal del Mar: quiénes son los jueces de Brasil y Chile que votaron contra la Argentina y quiénes son los tres que lo hicieron a favor",
-   "summary": "Son los magistrados George Rodrigo Bandeira Galindo y María Teresa Infante Caffi, quienes se pronunciaron en contra del reclamo del gobierno de Milei con otros 16 jueces de un total de 21.",
-   "link": "https://www.clarin.com/politica/tribunal-mar-jueces-brasil-chile-votaron-argentina-favor_0_rIE4lNpIN9.html",
-   "date": "2026-11-28T17:25:18+00:00"
-  },
-  {
-   "category": "Argentina",
    "source": "La Nación",
    "title": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
    "summary": "El ministro Carlos Bianco acusó a Milei de dejar pasar “casi nueve meses” desde que las empresas anunciaron su decisión de invertir; el massismo señaló que “la improvisación tiene costos”",
    "link": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/",
    "date": "2026-11-28T17:18:12+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Rumbo a la gloria: los hinchas de Estudiantes se dirigen al Centenario cantando adentro del Río de la Plata",
-   "summary": "De la playa al estadio: los fanas del Pincha coparon Montevideo y se hacen sentir a horas del partido que los hace soñar con la gloria. Uruguay es una fiesta pincharrata.",
-   "link": "https://www.ole.com.ar/estudiantes/estudiantes-caravana-ilusion-hinchas-centenario-final-libertadores_0_xQfcRelAUn.html",
-   "date": "2026-11-28T17:11:44+00:00"
   },
   {
    "category": "Tecnología",
@@ -410,14 +714,6 @@
    "date": "2026-11-28T16:58:24+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "Varios expertos coinciden en que el fallo adverso del Tribunal Internacional del Mar era previsible",
-   "summary": "Especialistas consultados por LA NACION señalaron que la vía judicial era un camino riesgoso; llaman a mantener los reclamos históricos de la Argentina por la vía política y diplomática; los votos en disidencia",
-   "link": "https://www.lanacion.com.ar/politica/varios-expertos-coinciden-en-que-el-fallo-adverso-del-tribunal-internacional-del-mar-era-previsible-nid28112026/",
-   "date": "2026-11-28T16:41:15+00:00"
-  },
-  {
    "category": "Economía",
    "source": "Infobae Economía",
    "title": "Tras la recesión técnica: cómo se fundamentan las proyecciones de crecimiento del PBI para 2027",
@@ -426,68 +722,12 @@
    "date": "2026-11-28T16:40:04+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "\"De un modo u otro, los vamos a frenar\": la estrategia del Gobierno para detener Sea Lion pese al fallo del Tribunal del Mar",
-   "summary": "El organismo con sede en Hamburgo rechazó por 18 votos contra 3 las medidas provisionales pedidas por Buenos Aires, pero el Gobierno ya anticipó los próximos pasos del arbitraje y mantiene una ofensiva paralela de sanciones, denuncias penales y presión diplomática",
-   "link": "https://www.infobae.com/politica/2026/11/28/de-un-modo-u-otro-los-vamos-a-frenar-la-estrategia-del-gobierno-para-detener-sea-lion-pese-al-fallo-del-tribunal-del-mar/",
-   "date": "2026-11-28T16:36:42+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "Malvinas, una causa que exige visión estratégica",
-   "summary": "La verdadera dimensión de la decisión del Tribunal del Mar y el camino que debe mantener la Argentina en su reclamo de soberanía",
-   "link": "https://www.lanacion.com.ar/politica/malvinas-una-causa-que-exige-vision-estrategica-nid28112026/",
-   "date": "2026-11-28T16:32:19+00:00"
-  },
-  {
    "category": "Tecnología",
    "source": "Xataka",
    "title": "El OPPO Find X9 es el mejor móvil de gama alta de 2026 sin apellidarse Pro ni Ultra porque la gama alta también necesita saber dónde parar",
    "summary": "La evolución de la telefonía móvil ha ido pareja a la mejora y miniaturización de los componentes electrónicos. ¿Sale un chip mejor ? Tenemos una nueva oleada de teléfonos, algo que ocurre cada año. Con un añadido: para sobresalir, los fabricantes han ido sumando nombres para…",
    "link": "https://www.xataka.com/moviles/oppo-find-x9-mejor-movil-gama-alta-2026-apellidarse-pro-ultra-porque-gama-alta-tambien-necesita-saber-donde-parar",
    "date": "2026-11-28T16:30:22+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "Quirno cruzó al gobierno británico por afirmar que Argentina \"fracasó\" ante el Tribunal del Mar por Malvinas: \"Interpretación sesgada\"",
-   "summary": "El canciller criticó duramente el comunicado que compartió en sus redes el secretario de Asuntos Exteriores del Reino Unido. El presidente Javier Milei también compartió ese mensaje.",
-   "link": "https://www.clarin.com/politica/quirno-cruzo-gobierno-britanico-afirmar-argentina-fracaso-tribunal-mar-malvinas-interpretacion-sesgada_0_d9C4CNLzcs.html",
-   "date": "2026-11-28T16:24:33+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "Un día entre tanques, helicópteros y bombas: cómo es por dentro un ejercicio militar de las FFAA en una playa bonaerense",
-   "summary": "LA NACION fue testigo del “Operativo Fénix”, que contó con un despliegue de alrededor de 2500 soldados en la zona de Punta Alta",
-   "link": "https://www.lanacion.com.ar/politica/un-dia-entre-tanques-helicopteros-y-bombas-testigos-de-escenas-de-guerra-en-una-playa-bonaerense-nid28112026/",
-   "date": "2026-11-28T16:22:26+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Diez clubes del fútbol paraguayo deberán cambiar de nombre: los motivos detrás de una decisión histórica",
-   "summary": "La Asociación Paraguaya de Fútbol resolvió que los llamados “clubes calendario” que tienen fechas en sus denominaciones deben modificar su nombre para el 2028",
-   "link": "https://www.infobae.com/deportes/2026/11/28/diez-clubes-del-futbol-paraguayo-deberan-cambiar-de-nombre-los-motivos-detras-de-una-decision-historica/",
-   "date": "2026-11-28T16:20:46+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "Polémica en Zárate: un concejal K se puso a adoctrinar a alumnos mientras entregaba computadoras y el intendente salió a cruzarlo",
-   "summary": "Se trata de Leandro Matilla, que habló ante chicos de primaria en nombre del Gobierno bonaerense. Eligió a Cristina y cuestionó a Macri. El jefe comunal, del PRO, salió a cruzarlo.",
-   "link": "https://www.clarin.com/politica/polemica-zarate-concejal-k-puso-adoctrinar-alumnos-entregaba-computadoras-intendente-salio-cruzarlo_0_VvYRrdQImL.html",
-   "date": "2026-11-28T16:16:17+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "El periodista Emiliano Pinsón retornará al país tras realizar un tratamiento experimental contra el Parkinson en Pamplona: “Hasta ahora la cosa no va bien”",
-   "summary": "El comunicador detalló que afronta cada vez más inconvenientes físicos, aunque dejó un mensaje positivo: “Estoy acá con ganas y siempre premiando la vida”",
-   "link": "https://www.infobae.com/deportes/2026/11/28/el-periodista-emiliano-pinson-retornara-al-pais-tras-realizar-un-tratamiento-experimental-contra-el-parkinson-en-pamplona-hasta-ahora-la-cosa-no-va-bien/",
-   "date": "2026-11-28T16:05:32+00:00"
   },
   {
    "category": "Internacional",
@@ -514,30 +754,6 @@
    "date": "2026-11-28T16:00:24+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Tensión entre Verón y Tapia en la cena de Conmebol previa a la final de la Copa Libertadores",
-   "summary": "Los dirigentes compartieron la mesa principal durante la cena de gala de la Conmebol en Montevideo, pero mantuvieron una marcada distancia. Apenas intercambiaron un saludo de compromiso y no volvieron a interactuar a lo largo de toda la velada previa a la final de la Copa…",
-   "link": "https://www.clarin.com/deportes/tension-veron-tapia-cena-conmebol-previa-final-copa-libertadores_0_X9GCwiSmib.html",
-   "date": "2026-11-28T16:00:00+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "El delantero del Vasco da Gama detenido tras un entrenamiento se descompensó en prisión: investigan si forma parte de una organización criminal",
-   "summary": "David Correa da Fonseca recibió atención médica dentro del complejo de Benfica. Fue recibido “pálido y nervioso”, según los datos aportados por la prensa brasileña",
-   "link": "https://www.infobae.com/deportes/2026/11/28/el-delantero-del-vasco-da-gama-detenido-tras-un-entrenamiento-se-descompenso-en-prision-investigan-si-forma-parte-de-una-organizacion-criminal/",
-   "date": "2026-11-28T15:56:32+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "El campeón de la Copa Davis que acompaña los primeros pasos de su hijo en el tenis: “Me gustaría que no pierda su esencia”",
-   "summary": "",
-   "link": "https://www.infobae.com/deportes/2026/11/28/el-campeon-de-la-copa-davis-que-acompana-los-primeros-pasos-de-su-hijo-en-el-tenis-me-gustaria-que-no-pierda-su-esencia/",
-   "date": "2026-11-28T15:41:48+00:00"
-  },
-  {
    "category": "Tecnología",
    "source": "Xataka",
    "title": "Una experta lo tiene claro: el \"ya empiezo en enero\" es el mayor enemigo de tus buenos hábitos",
@@ -562,14 +778,6 @@
    "date": "2026-11-28T15:20:22+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "La reacción de un exsecretario de Malvinas por el impacto que podría tener el fallo del Tribunal del Mar",
-   "summary": "La oposición criticó la decisión del Gobierno de ir por esa vía para frenar la explotación en el entorno de las islas; Pro dijo que hay que aprobar la ley de Soberanía",
-   "link": "https://www.lanacion.com.ar/politica/la-advertencia-de-un-exsecretario-de-malvinas-por-el-impacto-que-podria-tener-el-fallo-del-tribunal-nid28112026/",
-   "date": "2026-11-28T15:12:07+00:00"
-  },
-  {
    "category": "Tecnología",
    "source": "Xataka",
    "title": "Todos conocemos a alguien que predice las borrascas con un pinchazo en la rodilla. La ciencia ha tenido que puntualizarlo",
@@ -584,22 +792,6 @@
    "summary": "Argentina lo exporta a granel a España y regresa embotellado. El peso del costo local y los planes de la líder del rubro. Un banco regional que apuesta a un segmento poco explorado, la plataforma de cobro en la que se apoya Coca Cola y los viajes compartidos, en los secretos…",
    "link": "https://www.clarin.com/economia/largo-camino-ida-vuelta-aceite-oliva_0_OEIF0J2W5j.html",
    "date": "2026-11-28T14:56:26+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "El juez analiza documentos y computadoras secuestrados en el allanamiento a la segunda mansión atribuida a Pablo Toviggino",
-   "summary": "Daniel Rafecas y el fiscal Ramiro Gonzalez recibieron la primera parte de los elementos secuestrados anoche por la Policía Federal. Y decidirán cómo seguir la investigación. Dudas por una pista que el juez Gonzalez Charvay no investigó.",
-   "link": "https://www.clarin.com/politica/juez-analiza-documentos-computadoras-secuestrados-allanamiento-segunda-mansion-atribuida-pablo-toviggino_0_ixEVkIKKip.html",
-   "date": "2026-11-28T14:43:46+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "Una senadora de Karina le marcó la cancha a Patricia Bullrich por la continuidad del Gobierno en 2027: \"El proyecto es Milei\"",
-   "summary": "Se trata de la neuquina Nadia Márquez. Fue luego de que la exministra de Seguridad afirmara que no es \"verticalista\" y que es \"socia\" de Milei. Guillermo Francos opinó que Bullrich perdería con Milei.",
-   "link": "https://www.clarin.com/politica/senadora-karina-marco-cancha-patricia-bullrich-continuidad-gobierno-2027-proyecto-milei_0_NAktVVVLJo.html",
-   "date": "2026-11-28T14:42:22+00:00"
   },
   {
    "category": "Tecnología",
@@ -619,14 +811,6 @@
   },
   {
    "category": "Argentina",
-   "source": "La Nación",
-   "title": "El Tribunal del Mar rechazó el reclamo argentino para frenar provisoriamente la explotación petrolera en Malvinas",
-   "summary": "Los 21 miembros expusieron los argumentos de ambos países y anunciaron la decisión; la Argentina había presentado cuatro puntos y todos fueron rechazados",
-   "link": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-rechazo-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-nid28112026/",
-   "date": "2026-11-28T14:02:07+00:00"
-  },
-  {
-   "category": "Argentina",
    "source": "Infobae",
    "title": "La Libertad Avanza se alió con la UCR, el MID y partidos provinciales para armar un frente electoral en La Pampa",
    "summary": "El vocero presdencial y presidente del partido provincial, Adrián Ravier, encabezó la firma del acuerdo. Anunciaron que participarán “de manera conjunta en las elecciones provinciales y eventualmente las nacionales de 2027”",
@@ -642,28 +826,12 @@
    "date": "2026-11-28T13:54:53+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "El Gobierno confirmó el temario de sesiones extraordinarias en el Congreso: incluyó la ley Malvinas",
-   "summary": "La agenda oficial reúne once puntos entre los que se encuentran también el Presupuesto 2027 y el “Super RIGI”",
-   "link": "https://www.lanacion.com.ar/politica/el-gobierno-confirmo-el-temario-de-sesiones-extraordinarias-en-el-congreso-incluyo-la-ley-malvinas-nid28112026/",
-   "date": "2026-11-28T13:49:08+00:00"
-  },
-  {
    "category": "Internacional",
    "source": "BBC Mundo",
    "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
    "summary": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas.",
    "link": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-28T13:38:45+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "El presidente de la Corte advirtió sobre los riesgos de la inteligencia artificial",
-   "summary": "Horacio Rosatti alertó sobre la falsa ilusión de tener “un millón de amigos” por tener seguidores en redes sociales, y llamó a los ciudadanos a involucrarse en “la participación real antes que virtual” de los asuntos públicos para mejorar la calidad institucional.",
-   "link": "https://www.clarin.com/politica/presidente-corte-advirtio-riesgos-inteligencia-artificial_0_lJP0rW24cs.html",
-   "date": "2026-11-28T13:26:27+00:00"
   },
   {
    "category": "Argentina",
@@ -675,67 +843,11 @@
   },
   {
    "category": "Argentina",
-   "source": "La Nación",
-   "title": "Los 4 argumentos de la Argentina sobre el reclamo por Malvinas y las razones del Tribunal del Mar para rechazarlos",
-   "summary": "Con 18 a 3, el organismo consideró que no se puede establecer su jurisdicción, sobre todo porque implicaría resolver sobre una disputa territorial",
-   "link": "https://www.lanacion.com.ar/politica/los-4-argumentos-de-la-argentina-sobre-el-reclamo-por-malvinas-y-las-razones-del-tribunal-del-mar-nid28112026/",
-   "date": "2026-11-28T13:23:18+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "El Gobierno lamenta que siga la explotación petrolera en Malvinas, pero celebra que se haya reconocido el conflicto de soberanía",
-   "summary": "Luego del fallo adverso del Tribunal del Mar, la Casa Rosada anticipó que continuará con su reclamo; además, pide a la oposición avanzar con la ley en el Congreso",
-   "link": "https://www.lanacion.com.ar/politica/tribunal-del-mar-el-gobierno-rechaza-que-el-reino-unido-pueda-continuar-la-explotacion-petrolera-nid28112026/",
-   "date": "2026-11-28T13:21:28+00:00"
-  },
-  {
-   "category": "Argentina",
    "source": "Infobae",
    "title": "El Gobierno arranca diciembre aferrado al programa económico y haciendo cálculos para las elecciones",
    "summary": "El oficialismo consiguió media sanción para la suspensión de las PASO y el Presupuesto 2027, convocó a extraordinarias durante todo el mes y descarta anuncios para reactivar el consumo, mientras en la Casa Rosada comienzan a delinear el escenario con el que Javier Milei…",
    "link": "https://www.infobae.com/politica/2026/11/28/el-gobierno-arranca-diciembre-aferrado-al-programa-economico-y-haciendo-calculos-para-las-elecciones/",
    "date": "2026-11-28T13:18:21+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
-   "summary": "La decisión, por 18 votos contra tres, deja al consorcio de empresas de Sea Lion sin restricciones para avanzar con el cronograma de perforaciones previsto para marzo de 2027. El arbitraje internacional, sin embargo, continúa abierto",
-   "link": "https://www.infobae.com/politica/2026/11/28/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/",
-   "date": "2026-11-28T13:10:35+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "El Gobierno británico celebró el fallo del Tribunal del Mar: \"Que Argentina respete el derecho de los habitantes de las Islas\"",
-   "summary": "A través de una declaración conjunta del secretario de Asuntos Exteriores y del fiscal general, el Reino Unido afirmó que \"no tiene dudas sobre su soberanía\" respecto a las Malvinas”",
-   "link": "https://www.infobae.com/politica/2026/11/28/el-gobierno-britanico-celebro-el-fallo-del-tribunal-del-mar-que-argentina-respete-el-derecho-de-los-habitantes-de-las-islas/",
-   "date": "2026-11-28T13:04:50+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Se terminó la temporada de Lionel Messi: cómo le fue en Inter Miami, el balance tras el Mundial y cuándo vuelve a jugar",
-   "summary": "El conjunto de la Florida cayó frente a Columbus Crew en la primera fase de los playoffs y se quedó sin chances de lograr el bicampeonato. El astro rosarino dirá presente el 20 de diciembre en la Bombonera para la despedida de Carlos Tevez.",
-   "link": "https://www.clarin.com/deportes/termino-temporada-lionel-messi-inter-miami-balance-mundial-vuelve-jugar_0_9PlRUCws86.html",
-   "date": "2026-11-28T13:02:55+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "El Gobierno cuestionó el fallo del Tribunal del Mar aunque destacó el reconocimiento de la disputa de soberanía de Malvinas",
-   "summary": "A través de un comunicado, el presidente Javier Milei advirtió que la decisión del organismo \"no es la última palabra\" y reclamó a la Cámara de Diputados que trate y sancione la próxima semana la Ley de Defensa de la Soberanía Nacional",
-   "link": "https://www.infobae.com/politica/2026/11/28/el-gobierno-cuestiono-el-fallo-del-tribunal-del-mar-aunque-destaco-el-reconocimiento-de-la-disputa-de-soberania-de-malvinas/",
-   "date": "2026-11-28T13:02:42+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "Malvinas: uno por uno, los principales argumentos del Tribunal del Mar para rechazar el reclamo argentino sobre la explotación petrolera",
-   "summary": "La solicitud del gobierno de Milei fue rechazada por 18 de los 21 jueces del tribunal.",
-   "link": "https://www.clarin.com/politica/malvinas-principales-argumentos-tribunal-mar-rechazar-reclamo-argentino-explotacion-petrolera_0_ZhvOs4yUjk.html",
-   "date": "2026-11-28T12:56:24+00:00"
   },
   {
    "category": "Internacional",
@@ -746,22 +858,6 @@
    "date": "2026-11-28T12:49:14+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "\"Esta decisión no es la última palabra\": el Gobierno rechazó el fallo del Tribunal del Mar y le pidió al Congreso que sancione la Ley Malvinas",
-   "summary": "Fue mediante un comunicado oficial que lleva la firma de Javier Milei. La Casa Rosada celebró que el Tribunal reconozca la disputa con el Reino Unido.",
-   "link": "https://www.clarin.com/politica/decision-ultima-palabra-gobierno-rechazo-fallo-tribunal-mar-pidio-congreso-sancione-ley-malvinas_0_i7E2UeSX14.html",
-   "date": "2026-11-28T12:47:32+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "Un amplio espectro opositor acercó posiciones y coincidió en armar un proyecto para ganarle a Milei en 2027",
-   "summary": "Fue durante el encuentro “Coordinar para ganar”, que se realizó en la Facultad de Ciencias Económicas de la UBA y que fue ideado y organizado por Martín Lousteau. Coincidencias y diálogo abierto",
-   "link": "https://www.infobae.com/politica/2026/11/28/un-amplio-espectro-opositor-acerco-posiciones-y-coincidio-en-armar-un-proyecto-para-ganarle-a-milei-en-2027/",
-   "date": "2026-11-28T12:46:41+00:00"
-  },
-  {
    "category": "Economía",
    "source": "Infobae Economía",
    "title": "Es argentino, vive en uno de los destinos más populares de Brasil y mostró cuánto gasta por mes",
@@ -770,36 +866,12 @@
    "date": "2026-11-28T12:43:13+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "El Gobierno convocó a extraordinarias a partir del 1ro. de diciembre con la eliminación de las PASO, Ley Malvinas y Presupuesto",
-   "summary": "El decreto firmado por Javier Milei establece sesiones hasta el 31 de diciembre. El temario incluye 11 proyectos entre los que también están el Súper RIGI y la ley complementaria de Ludopatía.",
-   "link": "https://www.clarin.com/politica/gobierno-convoco-extraordinarias-partir-1ro-diciembre-eliminacion-paso-ley-malvinas-presupuesto_0_owz5cbDix3.html",
-   "date": "2026-11-28T12:32:52+00:00"
-  },
-  {
    "category": "Economía",
    "source": "Clarín Economía",
    "title": "PASO: la racionalidad de un falso debate",
    "summary": "Las votaciones primarias, las quieran o no los partidos, son el entorno en el cual se han desarrollado las elecciones en las dos últimas décadas. Y un gobierno como el de Javier Milei, que no tiene partido, no tiene ninguna necesidad de adaptarse a un sistema creado para los…",
    "link": "https://www.clarin.com/economia/paso-racionalidad-falso-debate_0_mPgOcVr8y8.html",
    "date": "2026-11-28T12:04:13+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Instituto vs River, por los playoffs del Torneo Clausura 2026, EN VIVO: a qué hora juegan, formaciones y cómo ver el partido",
-   "summary": "La Gloria recibe al Millonario en el Estadio Monumental Presidente Perón por los cuartos de final. Seguí toda la cobertura por Clarín.",
-   "link": "https://www.clarin.com/deportes/instituto-vs-river-playoffs-torneo-clausura-2026-vivo-hora-juegan-formaciones-ver-partido_0_V0SwM2vDcq.html",
-   "date": "2026-11-28T12:00:48+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Vélez vs Independiente, por los playoffs del Torneo Clausura 2026, EN VIVO: a qué hora juegan, formaciones y cómo ver el partido",
-   "summary": "El Fortín recibe al Rojo en el Estadio José Amalfitani por los cuartos de final. Seguí toda la cobertura por Clarín.",
-   "link": "https://www.clarin.com/deportes/velez-vs-independiente-playoffs-torneo-clausura-2026-vivo-hora-juegan-formaciones-ver-partido_0_YUZT5qHIuX.html",
-   "date": "2026-11-28T11:56:38+00:00"
   },
   {
    "category": "Internacional",
@@ -866,52 +938,12 @@
    "date": "2026-11-28T10:45:10+00:00"
   },
   {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Euro hoy en México: precio y cotización de la divisa este sábado 28 de noviembre de 2026",
-   "summary": "Mirá la cotización del euro en México, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-   "link": "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-sabado-28-de-noviembre-de-2026_0_N9zZxmK1EH.html",
-   "date": "2026-11-28T10:45:09+00:00"
-  },
-  {
    "category": "Internacional",
    "source": "BBC Mundo",
    "title": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
    "summary": "Recién graduada, empezó a trabajar en una pujante empresa tecnológica que prometía revolucionar la atención médica. Pero descubrió algo oscuro y se atrevió a denunciarlo.",
    "link": "https://www.bbc.com/mundo/articles/c60qjwen98jdo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-28T09:59:57+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Estudiantes y Palmeiras, 58 años después: los héroes de la primera Copa Libertadores reviven la hazaña del Centenario",
-   "summary": "Pachamé, Flores, Poletti y Bilardo son los cuatro sobrevivientes de aquella final de 1968 que marcó el nacimiento de una mística. Tres de ellos reviven con Clarín los secretos de aquel equipo de Zubeldía y palpitan la nueva definición en la misma cancha.",
-   "link": "https://www.clarin.com/deportes/estudiantes-palmeiras-58-anos-despues-heroes-primera-copa-libertadores-reviven-hazana-centenario_0_erIh7dCWV7.html",
-   "date": "2026-11-28T09:00:39+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Ranking mundial: cuáles son las selecciones con mejor recambio Sub 23, qué lugar ocupa Argentina y las promesas que se vienen",
-   "summary": "Un informe del Observatorio CIES analizó el nivel de los 20 mejores juveniles elegibles en 80 países. En promedio, España está al frente, con Lamine Yamal como principal figura, mientras que Argentina descansa en Nico Paz. También se nombran a los que no debutaron a nivel…",
-   "link": "https://www.clarin.com/deportes/ranking-mundial-selecciones-mejor-recambio-sub-23-lugar-ocupa-argentina-promesas-vienen_0_74QV0t50kf.html",
-   "date": "2026-11-28T09:00:39+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "La increíble paradoja de Estudiantes con Chiqui Tapia, que comenzó hace un año y puede favorecer a Barracas",
-   "summary": "En la temporada pasada, un escándalo arbitral en el torneo local desató un efecto dominó impensado. El Pincha fue campeón del Clausura y clasificó a la Libertadores, que define esta tarde con Palmeiras. Si gana, liberará cupo y meterá al equipo de los Tapia en la Sudamericana…",
-   "link": "https://www.clarin.com/deportes/increible-paradoja-estudiantes-chiqui-tapia-comenzo-hace-ano-puede-favorecer-barracas_0_ukgSkK19Rl.html",
-   "date": "2026-11-28T09:00:39+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "F1 GP de Qatar, EN VIVO: Franco Colapinto encara la clasificación y cómo ver la Fórmula 1",
-   "summary": "El argentino quedó 16° en la última práctica, en una pista compleja para Alpine. Gasly fue 14°, apenas a dos décimas y media. Es clave la qualy para la penúltima carrera del año.",
-   "link": "https://www.clarin.com/deportes/f1-gp-qatar-colapinto-vivo-horarios-fp3-clasificacion-ver-formula-1_0_MYBsdcq4y6.html",
-   "date": "2026-11-28T09:00:39+00:00"
   },
   {
    "category": "Economía",
@@ -936,38 +968,6 @@
    "summary": "Transporte, peajes, colegios privados y medicina privada tendrán nuevos ajustes. Qué pasará con la luz, el gas y el agua",
    "link": "https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/",
    "date": "2026-11-28T06:24:56+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Después del impacto de la suba del dólar en el precio de los autos: ¿conviene comprar un nacional o un importado?",
-   "summary": "Las terminales aplican distintas estrategias frente al salto cambiario: algunas pesifican sus listas, mientras otras ya apuestan a la baja de precios que habilitará el cupo de importación de 2027 para vehículos eléctricos",
-   "link": "https://www.infobae.com/economia/2026/11/28/despues-del-impacto-de-la-suba-del-dolar-en-el-precio-de-los-autos-conviene-comprar-un-nacional-o-un-importado/",
-   "date": "2026-11-28T06:24:07+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Las acciones argentinas tuvieron una fuerte recuperación y el riesgo país cayó más de 100 puntos en una semana muy volátil",
-   "summary": "Las subas de Wall Street y el Bovespa impulsaron los activos argentinos. Los bonos en dólares subieron 3% y el índice de JP Morgan cayó a 960 puntos. El dólar subió $30 en el BNA y el BCRA solo compró USD 61 millones",
-   "link": "https://www.infobae.com/economia/2026/11/28/las-acciones-argentinas-tuvieron-una-fuerte-recuperacion-y-el-riesgo-pais-cayo-mas-de-100-puntos-en-una-semana-muy-volatil/",
-   "date": "2026-11-28T06:23:19+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Cómo solucionar la disparatada mora personal regional creada por el Estado",
-   "summary": "Los encajes del 45%, una carga tributaria desmedida y el alto índice de incumplimiento obligan a inmovilizar cuantiosos fondos en las entidades financieras, elevando el costo del crédito al consumidor",
-   "link": "https://www.infobae.com/opinion/2026/11/28/como-solucionar-la-disparatada-mora-personal-regional-creada-por-el-estado/",
-   "date": "2026-11-28T06:21:35+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "La IA no abarata el software, pero cambia dónde está el costo",
-   "summary": "La reducción de plazos permite a las consultoras ofrecer descuentos o más funcionalidades, pero el uso de modelos, la capacitación y la supervisión del código incorporan gastos variables a los contratos",
-   "link": "https://www.infobae.com/opinion/2026/11/28/la-ia-no-abarata-el-software-pero-cambia-donde-esta-el-costo/",
-   "date": "2026-11-28T06:20:50+00:00"
   },
   {
    "category": "Internacional",

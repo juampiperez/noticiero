@@ -1,37 +1,533 @@
 {
- "updated": "2027-01-02T13:04:28.359608+00:00",
+ "updated": "2027-01-02T19:01:05.133300+00:00",
  "items": [
   {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "La reacción de Mastantuono en el gol del jugador que lo reemplazó en Fiorentina que da que hablar en Italia en medio de los rumores de su salida",
+   "summary": "El argentino fue suplente por tercer juego seguido mientras las versiones indican que se marcharía del club. Sin embargo, protagonizó una eufórica celebración en el segundo tanto de Wilfried Gnonto",
+   "link": "https://www.infobae.com/deportes/2027/01/02/la-reaccion-de-mastantuono-en-el-gol-del-jugador-que-lo-reemplazo-en-fiorentina-que-da-que-hablar-en-italia-en-medio-de-los-rumores-de-su-salida/",
+   "date": "2027-01-02T18:56:43+00:00"
+  },
+  {
    "category": "Internacional",
    "source": "Infobae Mundo",
-   "title": "Guerra en Medio Oriente EN VIVO | El Ejército de Israel informó que está atacando la central nuclear iraní de Natanz",
-   "summary": "Las Fuerzas de Defensa indicaron que llevan adelante un operativo “a gran escala” contra la mayor instalación de enriquecimiento de uranio iraní",
+   "title": "Guerra en Medio Oriente EN VIVO | Israel lanzó una nueva oleada de bombardeos contra objetivos militares en Irán",
+   "summary": "El régimen iraní no confirmó la muerte de su líder supremo y elevó a 216 los fallecidos por los bombardeos. Teherán respondió con misiles y drones contra países del Golfo y amenazó a los petroleros que atraquen en la región",
    "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
-   "date": "2027-01-02T12:55:31+00:00"
+   "date": "2027-01-02T18:45:47+00:00"
   },
   {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "El operativo de Estados Unidos e Israel contra el régimen de Irán también alcanzó varios puntos clave de Irak",
-   "summary": "Bagdad ordenó el cierre del espacio aéreo nacional durante 24 horas",
-   "link": "https://www.infobae.com/america/mundo/2027/01/02/el-operativo-de-estados-unidos-e-israel-contra-el-regimen-de-iran-tambien-alcanzo-varios-puntos-clave-de-irak/",
-   "date": "2027-01-02T12:53:18+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Blanqueamiento, macroalgas y pérdida de coral: el estado de los arrecifes de Centroamérica",
-   "summary": "El informe de Arrecifes Saludables para Gente Saludable advierte que la recuperación del sistema depende de reforzar el saneamiento, el manejo pesquero, la vigilancia y la protección efectiva de zonas marinas.",
-   "link": "https://www.infobae.com/guatemala/2027/01/02/blanqueamiento-macroalgas-y-perdida-de-coral-el-estado-de-los-arrecifes-de-centroamerica/",
-   "date": "2027-01-02T12:45:22+00:00"
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "El gobierno argentino respaldó las acciones de Estados Unidos e Israel sobre Irán",
+   "summary": "La Cancillería difundió un comunicado en el que reclamó garantizar la circulación de buques petroleros en el estrecho de Ormuz y anunció asistencia para los ciudadanos en la región",
+   "link": "https://www.infobae.com/politica/2027/01/02/argentina-apoyo-las-acciones-de-estados-unidos-e-israel-sobre-iran/",
+   "date": "2027-01-02T18:44:30+00:00"
   },
   {
    "category": "Deportes",
    "source": "Olé",
-   "title": "Rafa Benítez vuelve a la Premier: dirigirá al Ipswich de Exequiel Palacios",
-   "summary": "El español, de 66 años, firmó contrato hasta 2029 con el Ipswich Town, último en la tabla. Este sábado no estará en el banco ante el Arsenal: debutará el próximo martes frente al Coventry City.",
-   "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/rafa-benitez-ipswich-inglaterra-nuevo-dt_0_rWa0Bxpd1c.html",
-   "date": "2027-01-02T12:44:54+00:00"
+   "title": "Los mandamientos de Luis Enrique para ser jugador del PSG: \"No alcanza con ser...\"",
+   "summary": "El DT del París reveló en una entrevista que, a la hora de comprar jugadores, no sólo mira sus cualidades técnicas, sino que también tiene en cuenta otros factores que considera más importantes.",
+   "link": "https://www.ole.com.ar/futbol-internacional/francia/luisenrique-mandamientos-jugador-psg-entorno-representantes_0_PLQOLkDZ2t.html",
+   "date": "2027-01-02T18:43:42+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Mac Allister y su gol agónico para darle el triunfo al Liverpool: \"Es una sensación increíble...\"",
+   "summary": "El volante de la Selección Argentina puso el 2-1 final de los Reds ante Conventry en Anfield. Mirá todo lo que dijo.",
+   "link": "https://www.ole.com.ar/futbol-internacional/declaraciones-mac-allister-golazo-agonico-liverpool-coventry_0_RgcGu3pI3C.html",
+   "date": "2027-01-02T18:43:17+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Ámbito",
+   "title": "La venta de autos usados cayó un 3% en 2026: cuáles fueron los modelos más vendidos",
+   "summary": "El mercado de segunda mano registró una caída menor que el de los 0km. La falta de financiamiento continúa siendo uno de los principales obstáculos para el sector.",
+   "link": "https://www.ambito.com/economia/la-venta-autos-usados-cayo-un-3-2026-cuales-fueron-los-modelos-mas-vendidos-n6361846",
+   "date": "2027-01-02T18:40:00+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Una camiseta de River Plate fue elegida como la mejor del 2026: el top 10 del año y las casacas ganadoras anteriores",
+   "summary": "Un sitio especializado en camisetas de fútbol clásicas de Gran Bretaña ponderó a la edición especial del Millonario como la más destacada",
+   "link": "https://www.infobae.com/deportes/2027/01/02/una-camiseta-de-river-plate-fue-elegida-como-la-mejor-del-2026-el-top-10-del-ano-y-las-casacas-ganadoras-anteriores/",
+   "date": "2027-01-02T18:34:56+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "El Gobierno apoyó los ataques de EE.UU. e Israel a Irán y reforzó los controles en todo el país",
+   "summary": "El operativo nacional se centra en “la infraestructura crítica, la comunidad judía y las representaciones diplomáticas extranjeras”",
+   "link": "https://www.lanacion.com.ar/politica/el-gobierno-refuerza-los-controles-en-todo-el-pais-tras-los-ataques-de-eeuu-e-israel-a-iran-nid02012027/",
+   "date": "2027-01-02T18:33:09+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "El nuevo ciclo que arranca en River desde este lunes",
+   "summary": "Fernando Batista comenzará su trabajo como coordinador de Inferiores de, en una nueva etapa para el fútbol formativo del club tras la salida de Gabriel Rodríguez.",
+   "link": "https://www.ole.com.ar/river-plate/river-plate_0_l8iLRA3y39.html",
+   "date": "2027-01-02T18:32:09+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "EEUU realizará 20 ferias de pasaportes en enero de 2027: dónde estarán y quiénes pueden acudir",
+   "summary": "Las jornadas se desarrollarán en bibliotecas, universidades y oficinas públicas, con atención durante las tardes y los fines de semana",
+   "link": "https://www.infobae.com/estados-unidos/2027/01/02/eeuu-realizara-20-ferias-de-pasaportes-en-enero-de-2027-donde-estaran-y-quienes-pueden-acudir/",
+   "date": "2027-01-02T18:26:40+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "BBC Mundo",
+   "title": "Trump afirma que el líder supremo Mojtaba Jamenei murió en los ataques de EE.UU. e Israel contra Irán",
+   "summary": "\"El ayatolá Mojtaba Jamenei ha muerto, junto con varios de sus generales de más alto rango\", afirmó Trump. Por lo pronto, Irán no ha confirmado ni desmentido la información.",
+   "link": "https://www.bbc.com/mundo/articles/cmx22xzz2x4no?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T18:10:16+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "El feriado de Navidad y Año Nuevo deja 44 muertes en República Dominicana",
+   "summary": "El Centro de Operaciones de Emergencias presentó el balance final de los días festivos y las cifras encendieron alarmas. Un millón ochocientos mil vehículos circularon por las carreteras del país, dejando un saldo que el propio director del COE calificó como motivo de luto…",
+   "link": "https://www.infobae.com/republica-dominicana/2027/01/02/el-feriado-de-navidad-y-ano-nuevo-deja-44-muertes-en-republica-dominicana/",
+   "date": "2027-01-02T18:08:26+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Panamá busca la experiencia de Egipto para preservar el legado milenario de los señores de Coclé",
+   "summary": "El proyecto busca preservar y exhibir los hallazgos de una necrópolis de más de mil años de antigüedad, considerada fundamental para comprender las sociedades que habitaron el istmo antes de la conquista española.",
+   "link": "https://www.infobae.com/panama/2027/01/02/panama-busca-la-experiencia-de-egipto-para-preservar-el-legado-milenario-de-los-senores-de-cocle/",
+   "date": "2027-01-02T18:08:07+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Guatemala incorporó diez rutas internacionales durante 2026 con destinos en América y el Caribe",
+   "summary": "La terminal guatemalteca registró 4.372.175 pasajeros hasta el 15 de noviembre y superó el mismo período de 2025. La Dirección General de Aeronáutica Civil reportó 4.355.352 viajeros en igual lapso del año anterior y estimó que el movimiento de 2026 superaría los cinco…",
+   "link": "https://www.infobae.com/guatemala/2027/01/02/guatemala-incorporo-diez-rutas-internacionales-durante-2026-con-destinos-en-america-y-el-caribe/",
+   "date": "2027-01-02T18:07:47+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Doble salto en la arena: El Salvador brilla en el ranking mundial con la femenina en el Top 10 y la masculina rozando la élite",
+   "summary": "El fútbol playa salvadoreño despidió el 2026 en su punto más alto. El combinado masculino escaló dos posiciones para ubicarse undécimo y reafirmarse como el líder absoluto de la CONCACAF, justo cuando el país se alista para recibir el Mundial de 2027",
+   "link": "https://www.infobae.com/el-salvador/2027/01/02/doble-salto-en-la-arena-el-salvador-brilla-en-el-ranking-mundial-con-la-femenina-en-el-top-10-y-la-masculina-rozando-la-elite/",
+   "date": "2027-01-02T18:07:31+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "La primera infancia acumuló más del 63% de los cuadros respiratorios agudos graves durante 2026 en República Dominicana",
+   "summary": "El informe técnico reveló que los lactantes y párvulos sufrieron la mayor carga de internaciones por fallas respiratorias durante el ciclo recién concluido en los centros médicos del país caribeño",
+   "link": "https://www.infobae.com/republica-dominicana/2027/01/02/la-primera-infancia-acumulo-mas-del-63-de-los-cuadros-respiratorios-agudos-graves-durante-2026-en-republica-dominicana/",
+   "date": "2027-01-02T18:07:16+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Envejecimiento, enfermedades cardíacas y deterioro maternoinfantil: el perfil de mortalidad de Cuba según estadísticas",
+   "summary": "La concentración de muertes en las edades más avanzadas convivió con un aumento de los fallecimientos por causas cardiovasculares y con el deterioro de indicadores vinculados al embarazo, el parto y la primera infancia.",
+   "link": "https://www.infobae.com/cuba/2027/01/02/envejecimiento-enfermedades-cardiacas-y-deterioro-maternoinfantil-el-perfil-de-mortalidad-de-cuba-segun-estadisticas/",
+   "date": "2027-01-02T18:05:10+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Caminar mientras haces restas mentales: la sencilla prueba con la que la ciencia está midiendo el envejecimiento de tu cerebro",
+   "summary": "Solemos pensar que caminar es un reflejo mecánico que el cuerpo ejecuta en piloto automático. Sin embargo, para la neurología, dar un paso detrás de otro es una operación compleja que requiere de atención, planificación y control motor. La prueba está en lo que ocurre cuando…",
+   "link": "https://www.xataka.com/medicina-y-salud/caminar-haces-restas-mentales-sencilla-prueba-que-ciencia-esta-midiendo-envejecimiento-tu-cerebro",
+   "date": "2027-01-02T18:00:48+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Sonrisas en el reencuentro: todas las imágenes y los detalles del inicio del Boca 2027",
+   "summary": "El plantel convocado por el Vasco Arruabarrena empezó la primera de las largas jornadas que le esperan en Ezeiza. Plantel completo y confianza en lo que viene.",
+   "link": "https://www.ole.com.ar/boca-juniors/boca-leandroparedes-pretemporada-ezeiza-vascoarruabarrena-torneoapertura-copaargentina_0_OnJNW5beHx.html",
+   "date": "2027-01-02T18:00:37+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Un jugador del Nottingham Forest le tiró del pelo a su rival y se fue expulsado",
+   "summary": "Liam Delap vio la tarjeta roja ante Fulham tras un brusco agarrón a las rastas de Calvin Bassey y dejó a su equipo con diez sobre el final de la fecha.",
+   "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/nottingham-forest-roja-expulsion-liam-delap-fulham-premier-league-tiron-pelo_0_fq5RpJiRmO.html",
+   "date": "2027-01-02T17:57:36+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "«Baratos, accesibles y mortíferos»: EE. UU. advierte que no esperará un ataque con drones del régimen cubano en Miami",
+   "summary": "Estados Unidos no esperará a que un dron del régimen cubano impacte contra un avión comercial en Miami ni paralice el comercio marítimo en la región",
+   "link": "https://www.infobae.com/cuba/2027/01/02/baratos-accesibles-y-mortiferos-ee-uu-advierte-que-no-esperara-un-ataque-con-drones-del-regimen-cubano-en-miami/",
+   "date": "2027-01-02T17:55:14+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Crisis, desabastecimiento y desigualdad: los motores detrás del matrimonio infantil y las uniones precoces en Cuba",
+   "summary": "Aunque el marco legal erradicó las nupcias con personas menores de edad, casi el 30% de las jóvenes termina bajo esquemas de convivencia informal debido a la precariedad cotidiana y la ausencia de oportunidades de desarrollo",
+   "link": "https://www.infobae.com/cuba/2027/01/02/crisis-desabastecimiento-y-desigualdad-los-motores-detras-del-matrimonio-infantil-y-las-uniones-precoces-en-cuba/",
+   "date": "2027-01-02T17:54:51+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Marvel superó los USD 4.390 millones en taquilla en 2026: cuáles fueron sus películas más exitosas",
+   "summary": "El mercado estadounidense concentró una parte importante de los ingresos, impulsado por los estrenos de Spider-Man y los Vengadores",
+   "link": "https://www.infobae.com/estados-unidos/2027/01/02/marvel-supero-los-usd-4390-millones-en-taquilla-en-2026-cuales-fueron-sus-peliculas-mas-exitosas/",
+   "date": "2027-01-02T17:44:39+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Tras quedar libre de Boca Juniors, Agustín Marchesín se convirtió en nuevo arquero de Independiente",
+   "summary": "El arquero de 38 años se mudará a Avellaneda en busca de recuperar su mejor versión. No juega un partido oficial desde el 14 de abril pasado",
+   "link": "https://www.infobae.com/deportes/2027/01/02/tras-quedar-libre-de-boca-juniors-agustin-marchesin-se-convirtio-en-nuevo-arquero-de-independiente/",
+   "date": "2027-01-02T17:42:26+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Hay arquero: Agustín Marchesín fue anunciado en Independiente",
+   "summary": "El ex Boca, que viene de quedar libre, firmó contrato por una temporada con el Rojo.",
+   "link": "https://www.ole.com.ar/independiente/arquero-independiente-presento-agustin-marchesin_0_eljAsBtUKH.html",
+   "date": "2027-01-02T17:42:08+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "BBC Mundo",
+   "title": "En video: el momento en que EE.UU. arroja la \"madre de todas las bombas\" sobre Irán",
+   "summary": "La MOAB es una de las municiones no nucleares más potentes del arsenal militar estadounidense. Este es el instante en que es arrojada sobre la remota isla iraní de Farsi, en el Golfo.",
+   "link": "https://www.bbc.com/mundo/watch/cwg771k5y1gvo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T17:19:12+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Del vestuario de River campeón a su casa: la visita especial que tuvo Montiel en su cumpleaños",
+   "summary": "Cachete celebró sus 30 años a pura música.",
+   "link": "https://www.ole.com.ar/river-plate/gonzalo-montiel-cumpleanos-visita-especial-manseros-santiaguenos_0_4UG52kAXN2.html",
+   "date": "2027-01-02T17:18:51+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "El Gobierno enfrenta en 2027 un desafío fiscal más exigente para sostener el superávit pactado con el FMI",
+   "summary": "Economía acordó repetir el superávit primario de 1,4% del PBI comprometido para 2026, pero el Fondo de Asistencia Laboral, la quita de retenciones al campo y un margen de ajuste cada vez más reducido ponen en duda un cumplimiento sin sobresaltos",
+   "link": "https://www.infobae.com/economia/2027/01/02/el-gobierno-enfrenta-en-2027-un-desafio-fiscal-mas-exigente-para-sostener-el-superavit-pactado-con-el-fmi/",
+   "date": "2027-01-02T17:17:34+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Video: con un golazo olímpico el Arsenal le ganó al Ipswich y sigue puntero en la Premier League",
+   "summary": "El noruego Odegaard marcó los dos tantos de los Gunners: el segundo fue de un saque de esquina.",
+   "link": "https://www.ole.com.ar/futbol-internacional/video-gol-olimpico-arsenal-gano-ipswich-puntero-premier_0_ACE40eQzbR.html",
+   "date": "2027-01-02T17:16:49+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Con Mastantuono de suplente, Fiorentina goleó al líder Lazio con el hattrick de un delantero que está en el radar de la selección argentina",
+   "summary": "Mateo Pellegrino marcó un triplete en el triunfo 5-2 sobre el puntero y llegó a diez gritos en la Serie A. El ex River Plate, que podría marcharse del club, entró en el segundo tiempo",
+   "link": "https://www.infobae.com/deportes/2027/01/02/con-mastantuono-de-suplente-un-delantero-que-esta-en-el-radar-de-la-seleccion-argentina-brillo-en-fiorentina-con-un-hattrick-ante-el-lider-lazio/",
+   "date": "2027-01-02T17:07:29+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "Infobae Mundo",
+   "title": "Danny Boyle estrena su película sobre el nacimiento del sensacionalismo y el camino al clickbait en el periodismo del siglo XXI",
+   "summary": "‘Ink’, protagonizada por Guy Pearce en el rol de Rupert Murdoch, reconstruye cómo el diario The Sun transformó el periodismo británico en los años setenta y sentó las bases de la desinformación actual",
+   "link": "https://www.infobae.com/cultura/2027/01/02/danny-boyle-estrena-su-pelicula-sobre-el-nacimiento-del-sensacionalismo-y-el-camino-al-clickbait-en-el-periodismo-del-siglo-xxi/",
+   "date": "2027-01-02T17:05:00+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "Por qué las tarjetas físicas siguen funcionando y qué pueden y no pueden hacer quienes salen de vacaciones",
+   "summary": "El hackeo a Prisma, la empresa de medios de pago que emite y procesa los plásticos de Visa, Mastercard y American Express, genera lógica inquietud en los usuarios. Pero aún si teme usar su tarjeta, de ningún modo se desprenda de ella",
+   "link": "https://www.infobae.com/economia/2027/01/02/por-que-las-tarjetas-fisicas-siguen-funcionando-y-que-pueden-y-no-pueden-hacer-quienes-salen-de-vacaciones/",
+   "date": "2027-01-02T17:03:28+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Un monasterio medieval ha estado décadas abandonado en la costa de Galicia. El turismo de lujo quiere rescatarlo como hotel",
+   "summary": "Los últimos siglos no lo han tratado bien, pero el Monasterio de Santa María de Oia , en el sur de Galicia, sigue siendo la clase de monumento ante el que es difícil no sentirse sobrecogido. Y es comprensible. Sus raíces se hienden en el siglo XII , se presenta como el único…",
+   "link": "https://www.xataka.com/magnet/monasterio-medieval-ha-estado-decadas-abandonado-costa-galicia-turismo-lujo-quiere-rescatarlo-como-hotel",
+   "date": "2027-01-02T17:00:45+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Dabove, oficializado como nuevo DT de Unión",
+   "summary": "Si bien ya venía trabajando con el plantel, el ex Tigre fue formalmente anunciado como nuevo entrenador del Tate.",
+   "link": "https://www.ole.com.ar/union/dabove-nuevo-dt-union-oficializado_0_YZLufb5EpM.html",
+   "date": "2027-01-02T16:49:20+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Olé",
+   "title": "Lanús, a fondo para la Sudamericana: sigue Pellegrino, renovó Marcelino Moreno y se sumó Tarragona",
+   "summary": "Con la continuidad del entrenador, la extensión contractual de su enganche y el arribo del delantero, el Granate apunta todos los cañones al certamen continental.",
+   "link": "https://www.ole.com.ar/lanus/marcelino-moreno-mauricio-pellegrino-cristian-tarragona-lanus_0_kdfiWbeZ0i.html",
+   "date": "2027-01-02T16:47:16+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "Hackeo de tarjetas de crédito: ya se inició la reimpresión de más de un millón de plásticos",
+   "summary": "Sin embargo, las tarjetas físicas siguen funcionando, lo que se bloqueó es el e-commerce. Quienes reciban tarjeta nueva, al activarla desactivarán la que ya tenían",
+   "link": "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/",
+   "date": "2027-01-02T16:31:44+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Mateo Pellegrino anotó su primer hat-trick para la goleada de Fiorentina sobre Lazio y Mastantuono fue al banco",
+   "summary": "El delantero argentino marcó por triplicado en el triunfo 5-2. Los romanos son punteros, pero tras el duro golpe sus perseguidores pueden acercarse. El ex River estuvo entre los suplentes y apenas jugó 20 minutos.",
+   "link": "https://www.clarin.com/deportes/mateo-pellegrino-anoto-primer-hat-trick-goleada-fiorentina-lazio-mastantuono-banco_0_qDA76aSxTk.html",
+   "date": "2027-01-02T16:30:30+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "El tierno festejo de Julián Álvarez tras anotar en el triunfo del Atlético de Madrid: la reacción de su pareja",
+   "summary": "El atacante de la selección argentina abrió el marcador en la victoria por 2-1 del Atleti sobre el Rayo Vallecano. Giuliano Simeone marcó el tanto definitivo para obtener los tres puntos de visitante",
+   "link": "https://www.infobae.com/deportes/2027/01/02/el-tierno-festejo-de-julian-alvarez-tras-anotar-en-el-triunfo-del-atletico-de-madrid-la-reaccion-de-su-pareja/",
+   "date": "2027-01-02T16:25:05+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "La Nación",
+   "title": "Miguel Ángel Pires, el exrepresentante de futbolistas que unió a los Báez con el actual jefe de la SIDE y el viceministro de Justicia",
+   "summary": "Vinculó a Cristian Auguadra con el presunto testaferro de los Kirchner en 2015; acompañó al hijo mayor del empresario kirchnerista a las reuniones con el número dos de Juan Bautista Mahiques",
+   "link": "https://www.lanacion.com.ar/politica/miguel-angel-pires-el-exrepresentante-de-futbolistas-que-unio-a-los-baez-con-el-actual-jefe-de-la-nid02012027/",
+   "date": "2027-01-02T16:12:13+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "El Gobierno reforzó los controles de seguridad en todo el país tras la nueva ofensiva de EEUU e Israel contra Irán",
+   "summary": "El Ejecutivo anunció que intensificó la presencia de las Fuerzas Federales de Seguridad en objetivos sensibles, infraestructura crítica y representaciones diplomáticas, dentro del nivel de alerta alto vigente desde febrero del año pasado",
+   "link": "https://www.infobae.com/politica/2027/01/02/el-gobierno-reforzo-los-controles-de-seguridad-en-todo-el-pais-tras-la-nueva-ofensiva-de-eeuu-e-israel-contra-iran/",
+   "date": "2027-01-02T16:06:10+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Muse en WhatsApp o en su aplicación: es la misma IA, pero no da lo mismo dónde la uses",
+   "summary": "Con la llegada del peluche a las aplicaciones de WhatsApp , Meta planea llevar su agente de IA Muse a miles de millones de personas. Dicho agente no vive en WhatsApp, sino en un ordenador virtual en la nube de Meta . Y aquí entra una lógica duda: ¿es lo mismo usar Muse desde…",
+   "link": "https://www.xataka.com/robotica-e-ia/muse-whatsapp-su-aplicacion-ia-no-da-donde-uses",
+   "date": "2027-01-02T16:00:46+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Cristian Medina rescindió su contrato con Botafogo y podría convertirse en compañero de Lionel Messi",
+   "summary": "El volante de 24 años acordó la rescisión de su contrato tras el descenso del conjunto carioca a la segunda división de Brasil. Con el pase en su poder, negocia su incorporación a la MLS con el Inter Miami como principal interesado.",
+   "link": "https://www.clarin.com/deportes/cristian-medina-rescindio-contrato-botafogo-podria-convertirse-companero-lionel-messi_0_WMmCK352jc.html",
+   "date": "2027-01-02T15:59:38+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Ámbito",
+   "title": "Martín Menem aseguró que a la inflación \"le queda poco tiempo de vida\" y anticipó meses por debajo del 1%",
+   "summary": "El titular de Diputados defendió el programa económico del Gobierno y anticipó una inflación mensual inferior al 1% durante 2027. También habló del armado electoral de LLA.",
+   "link": "https://www.ambito.com/economia/martin-menem-aseguro-que-la-inflacion-le-queda-poco-tiempo-vida-y-anticipo-meses-debajo-del-1-n6361807",
+   "date": "2027-01-02T15:46:00+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Cristian Medina rescindió con Botafogo y podría ser compañero de Messi en Inter Miami",
+   "summary": "El mediocampista argentino que descendió con el club brasileño buscará nuevos rumbos",
+   "link": "https://www.infobae.com/deportes/2027/01/02/cristian-medina-rescindio-con-botafogo-y-podria-ser-companero-de-messi-en-inter-miami/",
+   "date": "2027-01-02T15:41:41+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Cada vez más adultos están volviendo a los juguetes. La ciencia empieza a preguntarse si ayudan contra el estrés",
+   "summary": "Hoy en día, llevamos ritmos de vida tan estresantes que, a menudo, en vez de intentar acabar con la raíz del estrés, no nos queda otra que buscar formas de paliar sus efectos . Es por eso que en los últimos años se han puesto de moda hobbies como hacer yoga, modelar cerámica…",
+   "link": "https://www.xataka.com/medicina-y-salud/cada-vez-adultos-estan-volviendo-a-juguetes-ciencia-empieza-a-preguntarse-ayudan-estres",
+   "date": "2027-01-02T15:30:50+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Gattuso aseguró que renunció como DT de Fiorentina tras apenas 23 días por el fichaje de un futbolista de la selección argentina",
+   "summary": "El actual entrenador de Lazio, líder de la Serie A, confesó los motivos de su salida del conjunto viola",
+   "link": "https://www.infobae.com/deportes/2027/01/02/gattuso-aseguro-que-renuncio-como-dt-de-fiorentina-tras-apenas-23-dias-por-el-fichaje-de-un-futbolista-de-la-seleccion-argentina/",
+   "date": "2027-01-02T15:30:15+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Infobae",
+   "title": "Martín Menem: “Milei va a ser el primer presidente no peronista reelecto”",
+   "summary": "El titular de Diputados se mostró convencido de que La Libertad Avanza ganará los comicios de 2027. También habló de Diego Santilli y del objetivo de expandir el espacio en las provincias",
+   "link": "https://www.infobae.com/politica/2027/01/02/martin-menem-milei-va-a-ser-el-primer-presidente-no-peronista-reelecto/",
+   "date": "2027-01-02T15:07:51+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "El tenis argentino pone primera en 2027: los detalles del debut del equipo albiceleste en la United Cup",
+   "summary": "El certamen por equipos marcará el inicio de la actividad para los jugadores nacionales, mientras que otros representantes competirán en los primeros torneos del circuito en Oceanía y Asia",
+   "link": "https://www.infobae.com/deportes/2027/01/02/el-tenis-argentino-pone-primera-en-2027-quienes-compiten-donde-juegan-y-cuando-debutan/",
+   "date": "2027-01-02T15:06:09+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Boox Note Mini C, análisis: tiene el tamaño perfecto para leer manga, pantalla a color y un problema llamado “su precio”",
+   "summary": "Hace unos meses probé el Boox Go 10.3 (Gen II) Lumi , un lector de libros electrónico de 10,3 pulgadas que, en pocas palabras, me enamoró. Por eso, cuando surgió la oportunidad de probar la nueva propuesta de la firma, el Boox Note Mini C, no me lo pensé. Es más pequeño, es a…",
+   "link": "https://www.xataka.com/analisis/boox-note-mini-c-analisis-review-caracteristicas-precio-especificaciones",
+   "date": "2027-01-02T15:00:48+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "Petróleo, oro y bitcoin: el impacto inicial del nuevo episodio bélico en el Golfo Pérsico",
+   "summary": "El precio del crudo fue el más impactado, tras un 2026 en el que entre puntas había aumentado más del 40%. El oro, que había caído 17,5% el año pasado, la mayor caída desde 2013, se recuperó levemente. El bitcoin, en cambio, abortó un amago de recuperación al cabo de un 2026…",
+   "link": "https://www.infobae.com/economia/2027/01/02/petroleo-oro-y-bitcoin-el-impacto-inicial-del-nuevo-episodio-belico-en-el-golfo-persico/",
+   "date": "2027-01-02T14:45:53+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "BBC Mundo",
+   "title": "EE.UU. e Israel lanzan ataques conjuntos contra Irán, que acusa a Trump de \"mentir\" para justificar la nueva agresión",
+   "summary": "El Comando Central de EE.UU. confirmó que lanzó un arma conocida como la \"madre de todas las bombas\", que es considerada la munición no nuclear más potente del arsenal estadounidense.",
+   "link": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T14:44:07+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Pegó una salvaje patada en la nuca de un rival que estaba en el suelo y recibió una sanción ejemplar en el futsal paraguayo",
+   "summary": "El Tribunal de Justicia Deportiva de Federación Paraguaya de Fútbol de Salón suspendió de por vida a Kevin Cáceres por una escalofriante agresión",
+   "link": "https://www.infobae.com/deportes/2027/01/02/pego-una-salvaje-patada-en-la-nuca-de-un-rival-que-estaba-en-el-suelo-y-recibio-una-sancion-ejemplar-en-el-futsal-paraguayo/",
+   "date": "2027-01-02T14:41:22+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Otro traspié para Mauricio Pochettino: Manchester United perdió 4-2, sumó la sexta derrota con el DT argentino y sufre con el descenso en la Premier League",
+   "summary": "",
+   "link": "https://www.infobae.com/deportes/2027/01/02/otro-traspie-para-mauricio-pochettino-manchester-united-perdio-4-2-sumo-la-sexta-derrota-con-el-dt-argentino-y-sufre-con-el-descenso-en-la-premier-league/",
+   "date": "2027-01-02T14:37:53+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Las lluvias torrenciales abren un almendral en Granada que deja al descubierto una necrópolis de la época romana",
+   "summary": "Cuando llueve mucho y muy fuerte, el agua arrastra lo que no está escrito: suciedad, cultivos y hasta la tierra. Eso es precisamente lo que pasó con las lluvias que cayeron sobre un campo de almendros en la Puebla de Don Fadrique. Y lo que normalmente suele aparecer es más…",
+   "link": "https://www.xataka.com/magnet/lluvias-torrenciales-abren-almendral-granada-que-deja-al-descubierto-necropolis-epoca-romana",
+   "date": "2027-01-02T14:30:49+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Dos estudiantes han conseguido hackear una antena de Starlink y SpaceX los ha recompensado con 100.000 dólares por contarlo",
+   "summary": "Dos estudiantes de la Universidad Técnica de Viena (TU Wien), Georg Felber y Johannes Berndorfer, lograron hackear una antena de Starlink con un cable de red, sin tocarla físicamente, sacando a relucir un problema de software que había pasado desapercibido a los ingenieros de…",
+   "link": "https://www.xataka.com/espacio/dos-estudiantes-han-conseguido-hackear-antena-starlink-spacex-ha-recompensado-100-000-dolares-contarlo",
+   "date": "2027-01-02T14:00:51+00:00"
+  },
+  {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Martín Menem dijo que \"la inflación está casi acribillada contra la pared\" y habló de la reelección de Javier Milei",
+   "summary": "El presidente de la Cámara de Diputados consideró que a la suba de precios \"le queda poco tiempo de vida en la Argentina\". \"Argentina ha sido bendecida con la aparición de una persona como Javier que tiene tan claro a dónde tenemos que ir\", destacó.",
+   "link": "https://www.clarin.com/politica/martin-menem-dijo-inflacion-acribillada-pared-hablo-reeleccion-javier-milei_0_bRZN07afie.html",
+   "date": "2027-01-02T13:57:02+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "Las imágenes de Elina Svitolina que alimentaron los rumores de romance tras el mediático divorcio de Gael Monfils",
+   "summary": "La tenista ucraniana, actual número seis del planeta, entrenó con Bohdan Boiko en Auckland",
+   "link": "https://www.infobae.com/deportes/2027/01/02/las-imagenes-de-elina-svitolina-que-alimentaron-los-rumores-de-romance-tras-el-mediatico-divorcio-de-gael-monfils/",
+   "date": "2027-01-02T13:51:07+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Inflación 2027: anticipan que bajaría al 24%, con menos presión de la carne y el petróleo y la incógnita del dólar",
+   "summary": "El 2026 habría cerrado en 30%. El año electoral podría empujar al alza al tipo de cambio.",
+   "link": "https://www.clarin.com/economia/inflacion-2027-anticipan-bajaria-24-presion-carne-petroleo-incognita-dolar_0_FhbQUuea9F.html",
+   "date": "2027-01-02T13:32:44+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "Una calculadora gratuita utiliza datos de la Comisión Europea para descubrir si las placas solares compensan en tu tejado",
+   "summary": "Nuestro país tiene sol e instalar paneles solares en casa es una de las alternativas para reducir la factura de la electricidad que más se está extendiendo en los últimos tiempos. Para comprobar su viabilidad, hay que estudiar cuántas horas de luz tiene nuestra localidad, qué…",
+   "link": "https://www.xataka.com/energia/calculadora-gratuita-utiliza-datos-comision-europea-para-descubrir-placas-solares-compensan-tu-tejado",
+   "date": "2027-01-02T13:30:51+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Clarín Deportes",
+   "title": "Quiénes son los juveniles que el Vasco Arruabarrena sumó a la pretemporada de Boca",
+   "summary": "El equipo volvió al trabajo este sábado en BocaPredio. Lo hizo sin refuerzos, pero con 7 jugadores que se formaron en sus divisiones juveniles. Como ocurrió con Jagger Herrera, Aranda y Flores, el DT busca potenciar a los chicos del club.",
+   "link": "https://www.clarin.com/deportes/juveniles-vasco-arruabarrena-sumo-pretemporada-boca_0_WFVemkyFOB.html",
+   "date": "2027-01-02T13:30:04+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Infobae Economía",
+   "title": "Las ventas de autos híbridos se dispararon 200% en 2026: cuáles fueron los 10 modelos más elegidos",
+   "summary": "A pesar de la ola de modelos chinos, dos automotrices tradicionales lideraron un segmento que ya explica un 16% del total de patentamientos y en el que Ford y Toyota se mantienen como dominadores",
+   "link": "https://www.infobae.com/economia/2027/01/02/las-ventas-de-autos-hibridos-se-dispararon-200-en-2026-cuales-fueron-los-10-modelos-mas-elegidos/",
+   "date": "2027-01-02T13:24:20+00:00"
+  },
+  {
+   "category": "Internacional",
+   "source": "BBC Mundo",
+   "title": "¿Es realmente lo mejor para las tribus indígenas aisladas que no tengamos contacto con ellas?",
+   "summary": "Algunos indígenas que viven en aislamiento han pedido contactar con las autoridades debido a que no tienen provisiones para sobrevivir.",
+   "link": "https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T13:18:37+00:00"
+  },
+  {
+   "category": "Deportes",
+   "source": "Infobae Deportes",
+   "title": "La estremecedora revelación de los rescatistas que encontraron el cuerpo del arquero del Santos Diógenes en Búzios",
+   "summary": "Los buzos hallaron muerto al futbolista de 25 años a 15 metros de profundidad, atrapado en redes de pesca en el fondo del mar",
+   "link": "https://www.infobae.com/deportes/2027/01/02/la-estremecedora-revelacion-de-los-rescatistas-que-encontraron-el-cuerpo-del-arquero-del-santos-diogenes-en-buzios/",
+   "date": "2027-01-02T13:13:15+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Niñeras: cuánto se paga por hora y por mes en enero de 2027",
+   "summary": "Los salarios mínimos varían según la modalidad de contratación y la cantidad de horas trabajadas. Qué adicionales deberán contemplar los empleadores.",
+   "link": "https://www.clarin.com/economia/nineras-paga-hora-mes-enero-2027_0_H5t5PD4LII.html",
+   "date": "2027-01-02T13:10:18+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "India avanza sobre el litio argentino: empezó a perforar en Catamarca e impulsa a sus petroleras a entrar en más yacimientos",
+   "summary": "Documentos del Parlamento indio revelan gestiones para ingresar en proyectos mineros de Catamarca, Salta y Jujuy. El país asiático comprometió US$ 25,7 millones en exploración y busca asegurarse el acceso al mineral para desarrollar su industria de baterías y vehículos…",
+   "link": "https://www.clarin.com/energia-y-mineria/india-avanza-litio-argentino-empezo-perforar-catamarca-impulsa-petroleras-entrar-yacimientos_0_16maHNfGG6.html",
+   "date": "2027-01-02T13:02:15+00:00"
+  },
+  {
+   "category": "Tecnología",
+   "source": "Xataka",
+   "title": "En 2026, la mayor revolución educativa de Harvard ha consistido en quitarles el ordenador a los estudiantes en una clase",
+   "summary": "En tiempos en los que la inteligencia artificial se ha convertido prácticamente en nuestra mejor amiga y la rendición cognitiva es un riesgo cada vez más presente, más de un pensador ha pedido reforzar las humanidades y la formación cultural para preservar nuestro pensamiento…",
+   "link": "https://www.xataka.com/magnet/2026-mayor-revolucion-educativa-harvard-ha-consistido-quitarles-ordenador-a-estudiantes-clase",
+   "date": "2027-01-02T13:00:55+00:00"
   },
   {
    "category": "Argentina",
@@ -40,62 +536,6 @@
    "summary": "Las partes desistieron de pruebas que habían ofrecido y restaría escuchar 100 declaraciones, la mitad de las que estaban previstas; el juicio se retomará a fines de enero, durante la feria judicial",
    "link": "https://www.lanacion.com.ar/politica/caso-cuadernos-la-lista-de-testigos-se-redujo-a-la-mitad-y-la-acusacion-final-a-cristina-kirchner-nid02012027/",
    "date": "2027-01-02T12:43:38+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "La estremecedora revelación de los rescatistas que encontraron el cuerpo del arquero del Santos Diógenes en Búzios",
-   "summary": "Los buzos hallaron muerto al futbolista de 25 años a 15 metros de profundidad, atrapado en redes de pesca en el fondo del mar",
-   "link": "https://www.infobae.com/deportes/2027/01/02/la-estremecedora-revelacion-de-los-rescatistas-que-encontraron-el-cuerpo-del-arquero-del-santos-diogenes-en-buzios/",
-   "date": "2027-01-02T12:41:03+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "La diáspora llegará a la Asamblea salvadoreña: ¿qué agenda deberían impulsar?",
-   "summary": "Pensiones portables, acceso a crédito y protección consular son parte de la agenda que César Ríos, de Agenda Migrante, considera prioritaria para quienes representen a los salvadoreños residentes fuera del país",
-   "link": "https://www.infobae.com/el-salvador/2027/01/02/la-diaspora-llegara-a-la-asamblea-salvadorena-que-agenda-deberian-impulsar/",
-   "date": "2027-01-02T12:35:01+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Cartago se posicionó como la segunda municipalidad más transparente de Costa Rica",
-   "summary": "El gobierno local obtuvo una calificación de 77,93 puntos, superó a otros 82 municipios y se ubicó entre las 20 instituciones públicas mejor evaluadas del país.",
-   "link": "https://www.infobae.com/costa-rica/2027/01/02/cartago-se-posiciono-como-la-segunda-municipalidad-mas-transparente-de-costa-rica/",
-   "date": "2027-01-02T12:32:31+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Honduras prepara nuevas declaratorias de grupos terroristas: Tomás Zambrano anuncia más acciones contra estructuras criminales",
-   "summary": "El presidente del Congreso Nacional adelantó que los organismos de inteligencia tienen identificadas nuevas organizaciones que podrían recibir esa clasificación, mientras el Legislativo prepara un segundo informe de resultados en materia de seguridad para enero de 2027.",
-   "link": "https://www.infobae.com/honduras/2027/01/02/honduras-prepara-nuevas-declaratorias-de-grupos-terroristas-tomas-zambrano-anuncia-mas-acciones-contra-estructuras-criminales/",
-   "date": "2027-01-02T12:31:17+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "El Ministerio de Salud de Nicaragua colocará implantes anticonceptivos a adolescentes desde los 15 años",
-   "summary": "La medida ofrecerá un método subdérmico con una duración de tres años y reabrió el debate sobre la prevención de embarazos no deseados y las condiciones de atención para esa población",
-   "link": "https://www.infobae.com/nicaragua/2027/01/02/el-ministerio-de-salud-de-nicaragua-colocara-implantes-anticonceptivos-a-adolescentes-desde-los-15-anos/",
-   "date": "2027-01-02T12:30:52+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Destinan $5.2 millones en becas para beneficiar a casi 40,000 estudiantes en Honduras",
-   "summary": "Los aportes individuales oscilarán entre 4.000 y 5.500 por alumno y contemplan dos líneas, una destinada a familias con gastos de escolarización y otra al reconocimiento del rendimiento académico de los estudiantes en distintos niveles.",
-   "link": "https://www.infobae.com/honduras/2027/01/02/destinan-52-millones-en-becas-para-beneficiar-a-casi-40000-estudiantes-en-honduras/",
-   "date": "2027-01-02T12:25:54+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Con tres argentinos, arranca el 2027 del Atlético de Madrid",
-   "summary": "El Colchonero, con Cuti Romero, Giuliano Simeone y Julián Álvarez, visita al Rayo Vallecano. Seguilo en Olé.",
-   "link": "https://www.ole.com.ar/futbol-internacional/espana/partido-rayo-vallecano-atletico-madrid-espana-julian-romero-giuliano_0_vRZp9mhzaa.html",
-   "date": "2027-01-02T12:14:47+00:00"
   },
   {
    "category": "Economía",
@@ -107,27 +547,11 @@
   },
   {
    "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Gattuso aseguró que renunció como DT de Fiorentina tras apenas 23 días por el fichaje de un futbolista de la selección argentina",
-   "summary": "El actual entrenador de Lazio, líder de la Serie A, confesó los motivos de su salida del conjunto viola",
-   "link": "https://www.infobae.com/deportes/2027/01/02/gattuso-aseguro-que-renuncio-como-dt-de-fiorentina-tras-apenas-23-dias-por-el-fichaje-de-un-futbolista-de-la-seleccion-argentina/",
-   "date": "2027-01-02T12:08:59+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "\"159 ubicaciones en 27 provincias\": Donald Trump compartió un mapa que mostró la magnitud de los ataques en todo Irán",
-   "summary": "La infografía difundida por el presidente estadounidense señaló puntos alcanzados durante la ofensiva militar y coincidió con reportes de bombardeos de fuerzas de Estados Unidos e Israel contra objetivos iraníes",
-   "link": "https://www.infobae.com/estados-unidos/2027/01/02/159-ubicaciones-en-27-provincias-donald-trump-compartio-un-mapa-que-mostro-la-magnitud-de-los-ataques-en-todo-iran/",
-   "date": "2027-01-02T12:07:16+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "BBC Mundo",
-   "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
-   "summary": "El Comando Central de EE.UU. confirmó que lanzó un arma conocida como la \"madre de todas las bombas\", que es considerada la munición no nuclear más potente del arsenal estadounidense.",
-   "link": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-02T12:02:45+00:00"
+   "source": "Clarín Deportes",
+   "title": "Atlético de Madrid ganó con los goles de Julián Álvarez y Giuliano Simeone y un destacado Cuti Romero",
+   "summary": "El delantero, que regresó al equipo de Diego Simeone tras tres partidos de ausencia, anotó el primer tanto del 2027 en la Liga. Su compañero en la Selección puso el 2 a 1 contra Rayo Vallecano. La figura fue el defensor de la Scaloneta.",
+   "link": "https://www.clarin.com/deportes/rayo-vallecano-vs-atletico-madrid-liga-espana-vivo-hora-juegan-formaciones-ver-partido_0_zaORvChSRM.html",
+   "date": "2027-01-02T12:03:11+00:00"
   },
   {
    "category": "Tecnología",
@@ -138,12 +562,20 @@
    "date": "2027-01-02T12:00:47+00:00"
   },
   {
+   "category": "Argentina",
+   "source": "Clarín",
+   "title": "Javier Milei, EN VIVO: en medio de la cautela oficial, el Presidente respaldó a Israel y cuestionó a Irán",
+   "summary": "El Presidente se limitó a repostear un mensaje del legislador porteño Waldo Wolff, quien sostuvo que Irán no debe tener una bomba nuclear por los atentados cometidos en la Argentina y el financiamiento de grupos terroristas.",
+   "link": "https://www.clarin.com/politica/javier-milei-vivo-medio-cautela-oficial-presidente-respaldo-israel-cuestiono-iran-pueda-tener-bomba-nuclear_0_q1iJVwgA8R.html",
+   "date": "2027-01-02T11:55:29+00:00"
+  },
+  {
    "category": "Deportes",
-   "source": "Olé",
-   "title": "Con Lisandro Martínez, el United cae 1-0 ante Brighton",
-   "summary": "El equipo de Mauricio Pochettino salió de la zona de descenso directo, pero necesita sumar nuevamente de a tres para resurgir en el plano doméstico. Seguilo en Olé.",
-   "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/manchester-united-lisandro-martinez-brighton-premier-league_0_DMjxgtJrm9.html",
-   "date": "2027-01-02T11:47:58+00:00"
+   "source": "Clarín Deportes",
+   "title": "Conmoción en Ecuador: asesinaron a la esposa de Jordy Alcívar, futbolista de la selección",
+   "summary": "La víctima había contraído matrimonio recientemente con Jordy Alcívar, mediocampista de Independiente del Valle que disputó el Mundial 2026 con La Tri.",
+   "link": "https://www.clarin.com/deportes/conmocion-ecuador-asesinaron-esposa-jordy-alcivar-futbolista-seleccion_0_dmDPWwD0Ku.html",
+   "date": "2027-01-02T11:49:40+00:00"
   },
   {
    "category": "Tecnología",
@@ -155,11 +587,11 @@
   },
   {
    "category": "Deportes",
-   "source": "Olé",
-   "title": "El desesperado pedido de un ex Independiente que sufrió un robo en su casa",
-   "summary": "Leonel Buter, quien debutó en 2012 bajo las órdenes del Tolo Gallego, fue víctima de un hurto en su domicilio de Córdoba e hizo una publicación en redes para solicitar ayuda.",
-   "link": "https://www.ole.com.ar/informacion-general/leo-buter-robo-independiente-camisetas-cordoba-pedido_0_pgQF07Ee70.html",
-   "date": "2027-01-02T11:31:55+00:00"
+   "source": "Clarín Deportes",
+   "title": "Manchester United volvió a tropezar ante Brighton y no puede salir del fondo",
+   "summary": "El equipo de Pochettino acumulaba dos triunfo al hilo. Sin embargo, cayó 4-2 en su visita a Las Gaviotas. Lisandro Martínez volvió a ser titular tras cinco partidos luego de superar una lesión.",
+   "link": "https://www.clarin.com/deportes/brighton-vs-manchester-united-premier-league-vivo-hora-juegan-formaciones-ver-partido_0_T7e9MWEmYx.html",
+   "date": "2027-01-02T11:36:47+00:00"
   },
   {
    "category": "Tecnología",
@@ -178,44 +610,60 @@
    "date": "2027-01-02T11:28:37+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "NBA: del récord de LeBron James con 42 años a las 14 victorias al hilo de los Celtics y a unos Spurs en lo más alto",
-   "summary": "El 2027 arrancó con todo. The King clavó un triple-doble inédito, Boston sigue de paseo por la Liga y San Antonio no afloja.",
-   "link": "https://www.ole.com.ar/basquet/nba-principales-resultados-1-enero-2027-lebron-james-sixers-boston-celtics-racha-victorias-san-antonio-spurs-lider_0_CszEG9cuJl.html",
-   "date": "2027-01-02T11:00:57+00:00"
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en Venezuela: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en Venezuela, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_d6QN2mzSlC.html",
+   "date": "2027-01-02T10:45:13+00:00"
   },
   {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "Reino Unido tiene 22 submarinos nucleares esperando desguace: es el primer país del mundo en desmontarlos pieza a pieza",
-   "summary": "El HMS Swiftsure (S126) fue un submarino nuclear de la Royal NAvy líder en su categoría que durante la década de los 70 y 80 se dedicó al espionaje dentro del contexto de la Guerra Fría. Entre las gestas de su historial está adquirir la firma acústica del portaaviones…",
-   "link": "https://www.xataka.com/magnet/reino-unido-tiene-22-submarinos-nucleares-esperando-desguace-asi-ha-empezado-a-desmontar-primero-pieza-a-pieza",
-   "date": "2027-01-02T11:00:53+00:00"
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en Uruguay: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en Uruguay, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_bgNyUICood.html",
+   "date": "2027-01-02T10:45:12+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Conmoción en Ecuador: asesinaron a la esposa de un futbolista de la selección",
-   "summary": "La víctima había contraído matrimonio recientemente con Jordy Alcívar, mediocampista de Independiente del Valle que disputó el Mundial 2026 con La Tri.",
-   "link": "https://www.ole.com.ar/informacion-general/ecuador-jordy-alcivar-esposaasesinato-manta-tiroteo_0_Am52HbWCyh.html",
-   "date": "2027-01-02T10:49:53+00:00"
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en Paraguay: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en Paraguay, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_76zfXM5Ay9.html",
+   "date": "2027-01-02T10:45:11+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Dolor en Ecuador: asesinaron a la esposa de un jugador de la selección en un ataque armado en Manta",
-   "summary": "Georka Heilyn Martínez, madre dos hijos y pareja del futbolista Jordy Alcívar, recibió varios disparos mientras circulaba por San Mateo",
-   "link": "https://www.infobae.com/deportes/2027/01/02/dolor-en-ecuador-asesinaron-a-la-esposa-de-un-jugador-de-la-seleccion-en-un-ataque-armado-en-manta/",
-   "date": "2027-01-02T10:35:07+00:00"
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en Panamá: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en Panamá, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_59T1NkuESE.html",
+   "date": "2027-01-02T10:45:10+00:00"
   },
   {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Estados Unidos e Israel abatieron a dos destacados dirigentes del régimen iraní",
-   "summary": "Se trata de los funcionarios Said Yalili, representante del líder supremo en el Consejo de Seguridad Nacional; y Ali Bageri Kani, ex negociador nuclear",
-   "link": "https://www.infobae.com/america/mundo/2027/01/02/estados-unidos-e-israel-abatieron-a-dos-destacados-dirigentes-del-regimen-irani/",
-   "date": "2027-01-02T10:26:28+00:00"
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en Perú: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en Perú, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_BdE2okFbAS.html",
+   "date": "2027-01-02T10:45:10+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en México: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en México, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_2vgqjhZUBo.html",
+   "date": "2027-01-02T10:45:09+00:00"
+  },
+  {
+   "category": "Economía",
+   "source": "Clarín Economía",
+   "title": "Euro hoy en Nicaragua: precio y cotización de la divisa este sábado 2 de enero de 2027",
+   "summary": "Mirá la cotización del euro en Nicaragua, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+   "link": "https://www.clarin.com/economia/euro-hoy-en-nicaragua-precio-y-cotizacion-de-la-divisa-este-sabado-2-de-enero-de-2027_0_EyRP2NRiGV.html",
+   "date": "2027-01-02T10:45:09+00:00"
   },
   {
    "category": "Internacional",
@@ -224,30 +672,6 @@
    "summary": "Investigaciones recientes han revelado que lo que ingerimos puede ayudar a nuestra salud mental.",
    "link": "https://www.bbc.com/mundo/articles/c6n0059kyknwo?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-02T10:23:47+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución",
-   "summary": "El phishing no nos suena ya a un correo con faltas de ortografía y una traducción de dudosa calidad: la IA permite redactar mensajes con contexto creíble, clonar páginas de inicio de sesión y lanzar campañas a gran escala. Y aunque la recomendación siempre fue tener una…",
-   "link": "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion",
-   "date": "2027-01-02T10:00:51+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Partidos de HOY, sábado 2 de enero: agenda, horario y por dónde ver fútbol EN VIVO",
-   "summary": "Sigue la actividad en las principales ligas de Europa, con acción del Atlético Madrid de Simeone y Julián Álvarez, del Manchester United de Lisandro Martínez, el Liverpool de Mac Allister y más. ¡Mirá!",
-   "link": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-sabado-2-enero-horario-ver-futbol-vivo-tv-online_0_mquw58dg2a.html",
-   "date": "2027-01-02T10:00:21+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "Ni Google Maps ni el Catastro clásico: ya puedes ver tu casa y otros 13 millones de edificios de España en 3D",
-   "summary": "Si entras en la Sede Electrónica del Catastro puedes consultar datos de un inmueble, como su superficie construida o su uso, e incluso ver muchos edificios en 3D. Pero si hablamos de la tridimensionalidad, este proyecto va un paso más allá: escribes una dirección, exploras el…",
-   "link": "https://www.xataka.com/servicios/google-maps-catastro-clasico-puedes-ver-tu-casa-otros-13-millones-edificios-espana-3d",
-   "date": "2027-01-02T09:00:48+00:00"
   },
   {
    "category": "Deportes",
@@ -282,27 +706,11 @@
    "date": "2027-01-02T09:00:24+00:00"
   },
   {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "A 25 años de la salida de la convertibilidad: los diálogos y las presiones de una trastienda que lo cambió todo",
-   "summary": "Economía de No Ficción. Este sábado 2 de enero se cumplen 25 años de la frase \"El que depositó dólares recibirá dólares\". La trastienda de la salida del 1 a 1: Remes dormía en el Banco Nación y en esos días lo llamó tres veces el ministro de Economía de España.",
-   "link": "https://www.clarin.com/economia/25-anos-salida-convertibilidad-dialogos-presiones-trastienda-cambio_0_xcSNkiyRp8.html",
-   "date": "2027-01-02T09:00:24+00:00"
-  },
-  {
    "category": "Deportes",
    "source": "Clarín Deportes",
    "title": "Rayo Vallecano vs. Atlético de Madrid: Julián Alvarez vuelve tras la lesión para revertir su peor año goleador en Europa",
    "summary": "El conjunto de Diego Simeone visita Vallecas con el regreso de su máxima figura tras superar un fuerte golpe en el pie. El \"Colchonero\" se ubica tercero en la tabla de posiciones y precisa sumar de a tres fuera de casa para no perderle pisada al Barcelona. ¿A qué hora es y…",
    "link": "https://www.clarin.com/deportes/rayo-vallecano-vs-atletico-madrid-julian-alvarez-vuelve-lesion-revertir-peor-ano-goleador-europa_0_XZCKputoAT.html",
-   "date": "2027-01-02T09:00:24+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Boca arranca la pretemporada: triple turno en Ezeiza, qué pasa con Merentiel y los refuerzos que busca Arruabarrena",
-   "summary": "El Xeneize se reencuentra este sábado en Boca Predio bajo las órdenes del Vasco, con la limpieza del grupo como prioridad inmediata. Con bajas ya confirmadas y una larga lista de jugadores que vuelven de préstamo por resolver, el club busca cerrar incorporaciones sin desarmar…",
-   "link": "https://www.clarin.com/deportes/boca-arranca-pretemporada-triple-turno-ezeiza-pasa-merentiel-refuerzos-busca-arruabarrena_0_CGjHGqrPjI.html",
    "date": "2027-01-02T09:00:24+00:00"
   },
   {
@@ -324,74 +732,10 @@
   {
    "category": "Internacional",
    "source": "BBC Mundo",
-   "title": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+   "title": "Por qué Trump vuelve a atacar Irán y por qué ahora, días después del operativo contra Cuba",
    "summary": "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio.",
    "link": "https://www.bbc.com/mundo/articles/cqkggx83wzljo?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-02T08:52:33+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "EN VIVO: Irán amenazó con atacar cualquier buque petrolero que atraque en terminales del Golfo Pérsico",
-   "summary": "La Guardia Revolucionaria anunció que todos los buques cisterna tienen prohibido atracar en esas zonas a partir de las 17:00 del sábado, hora local. “Cualquier buque petrolero que viole la prohibición será considerado un objetivo legítimo por nuestra parte”, advirtió el…",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
-   "date": "2027-01-02T08:40:45+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
-   "summary": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de los que más se jacta de proteger la seguridad: Anthropic. Sift es el proveedor…",
-   "link": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
-   "date": "2027-01-02T08:26:00+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "En 1906 un coche superó los 200 km/h: no llevaba una sola gota de gasolina, funcionaba con vapor de agua",
-   "summary": "No dejan de sucederse las noticias sobre avances en baterías de litio , en las de estado sólido , en el uso de hidrógeno o en la posibilidad de utilizar combustibles sintéticos para impulsar nuestros automóviles. Y no es un hecho casual, hace más de un siglo, la automoción…",
-   "link": "https://www.xataka.com/movilidad/1906-coche-supero-200-km-h-no-llevaba-sola-gota-gasolina-funcionaba-vapor-agua",
-   "date": "2027-01-02T08:00:48+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
-   "summary": "Segundo fin de semana largo por la Navidad, cuatro días por delante para descansar, disfrutar y hackear ... así que Italia ha tomado una medida drástica para evitarlo: cerrar el grueso de su banca online. El Consorzio Servizi Bancari (CSE), proveedor informático de numerosas…",
-   "link": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
-   "date": "2027-01-02T07:21:00+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "Infobae Mundo",
-   "title": "Trump ofrecerá una conferencia de prensa en Mar-a-Lago junto a los jefes militares de EEUU para informar sobre los ataques a Irán",
-   "summary": "“Hablarán y documentarán el ataque hasta ahora muy exitoso contra el principal Estado patrocinador del terrorismo en el mundo, la República Islámica iraní”, escribió el presidente estadounidense en su red social Truth Social",
-   "link": "https://www.infobae.com/estados-unidos/2027/01/02/trump-ofrecera-una-conferencia-de-prensa-en-mar-a-lago-junto-a-los-jefes-militares-de-eeuu-para-informar-sobre-los-ataques-a-iran/",
-   "date": "2027-01-02T07:02:32+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Sin elecciones PASO se anotan todos",
-   "summary": "Sin las primarias desaparecen las restricciones a competir que había creado la ley de 2010 sancionada por iniciativa de Néstor Kirchner con un solo objetivo: fortalecer los partidos impidiendo que los perdedores de una interna buscasen un repechaje integrando otras…",
-   "link": "https://www.clarin.com/economia/elecciones-paso-anotan_0_ntJi1BmFM6.html",
-   "date": "2027-01-02T06:18:16+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Los cinco juveniles de Boca Juniors que arrancarán la pretemporada con la Primera: la lista de 48 que debutaron en la era Riquelme",
-   "summary": "El Vasco Arruabarrena convocó a varias promesas de la cantera xeneize que arrancarán a trabajar con el plantel profesional",
-   "link": "https://www.infobae.com/deportes/2027/01/02/los-cinco-juveniles-de-boca-juniors-que-arrancaran-la-pretemporada-con-la-primera-la-lista-de-48-que-debutaron-en-la-era-riquelme/",
-   "date": "2027-01-02T05:54:59+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Kevin Benavides busca sorprender en el Rally Dakar y revela una dramática historia: “Me apuntaron con un fusil en el medio del desierto”",
-   "summary": "El salteño correrá en la categoría más importante de autos en la vuelta a África tras 20 años. El \"efecto sorpresa\", las claves y sus argumentos para una posible vuelta a Argentina de la carrera más dura del mundo",
-   "link": "https://www.infobae.com/deportes/2027/01/02/kevin-benavides-busca-sorprender-en-el-rally-dakar-y-revela-una-dramatica-historia-me-apuntaron-con-un-fusil-en-el-medio-del-desierto/",
-   "date": "2027-01-02T05:54:36+00:00"
   },
   {
    "category": "Economía",
@@ -442,14 +786,6 @@
    "date": "2027-01-02T05:22:08+00:00"
   },
   {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Cuáles fueron los 5 dolores más importantes de las pyme argentinas en 2026",
-   "summary": "El entramado de empresas pequeñas y medianas del país cerró un año exigente, con márgenes ajustados y apenas el 56,1% de su capacidad productiva utilizada en octubre, según la Confederación Argentina de la Mediana Empresa (CAME)",
-   "link": "https://www.infobae.com/opinion/2027/01/02/cuales-fueron-los-5-dolores-mas-importantes-de-las-pyme-argentinas-en-2026/",
-   "date": "2027-01-02T05:21:44+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "Infobae",
    "title": "Con PASO y por ahora sin reelecciones de intendentes, comienza la carrera en el PJ para suceder a Kicillof",
@@ -498,14 +834,6 @@
    "date": "2027-01-02T03:53:00+00:00"
   },
   {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Trump se enfrenta ante todo al lobby anti-China, no a los demócratas",
-   "summary": "Después de señalar que no vetará la ley restrictiva agregó que no la firmará porque es una norma “que sólo va a provocar graves problemas en las cadenas globales de producción”.",
-   "link": "https://www.clarin.com/economia/trump-enfrenta-lobby-anti-china-democratas_0_YPTBMaEQ1H.html",
-   "date": "2027-01-02T03:38:14+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "La Nación",
    "title": "Los intendentes del PJ se muestran cautelosos con la reelección indefinida, pero se aferran al compromiso de Kicillof",
@@ -522,30 +850,6 @@
    "date": "2027-01-02T02:52:36+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Hackearon la web deportiva de la Asociación Argentina de Tenis y le dejaron un mensaje a Gaudio: \"Tengo fotos...\"",
-   "summary": "Se trata del portal de gestión para los equipos que participan del torneo interclubes y los jugadores federados. Las palabras para el ex capitán de Copa Davis y reciente candidato a presidente de Independiente.",
-   "link": "https://www.clarin.com/deportes/hackearon-web-deportiva-asociacion-argentina-tenis-dejaron-mensaje-gaudio-fotos_0_parOMfT9LG.html",
-   "date": "2027-01-02T02:20:40+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Atento Boca: Palmeiras confirmó el regreso de un ídolo y uno de sus máximos goleadores antes de la Recopa Sudamericana",
-   "summary": "Raphael Veiga vuelve al equipo dirigido por Abel Ferreira tras su paso por el América de México y se preparará para enfrentar al conjunto argentino en la definición continental",
-   "link": "https://www.infobae.com/deportes/2027/01/02/atento-boca-palmeiras-confirmo-el-regreso-de-un-idolo-y-uno-de-sus-maximos-goleadores-antes-de-la-recopa-sudamericana/",
-   "date": "2027-01-02T01:37:15+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Murió un futbolista amateur de 24 años: fue la primera víctima de tránsito en La Plata",
-   "summary": "Se trata de Facundo Poblete, jugador de San Lorenzo de Villa Castells",
-   "link": "https://www.infobae.com/deportes/2027/01/02/murio-un-futbolista-amateur-fue-la-primera-victima-de-transito-en-la-plata/",
-   "date": "2027-01-02T01:03:41+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "Infobae",
    "title": "Tensión en Medio Oriente: Cancillería les pidió a los argentinos evitar viajes y extremar las precauciones en la región",
@@ -554,68 +858,12 @@
    "date": "2027-01-02T00:38:11+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Vélez cumplió 117 años: los cinco hitos de su historia, sus ídolos y desafíos para el 2027",
-   "summary": "En un nuevo aniversario del Fortín, Olé repasa sus jornadas de gloria. Las figuras que lo ubicaron como una institución modelo para el fútbol argentino y el objetivo del club con Quinteros a la cabeza.",
-   "link": "https://www.ole.com.ar/velez/velez-gustavo-quinteros-carlos-bianchi-aniversario-126-idolos_0_NQTt9jXjRf.html",
-   "date": "2027-01-02T00:15:58+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "El mensaje de Bizarrap a Vélez por su aniversario: \"Espero que tengamos muchas alegrías en 2027\"",
-   "summary": "El reconocido productor musical, que es hincha del Fortín, grabó un video para hacerle llegar un cálido saludo a los socios de cara al año entrante. Mirá...",
-   "link": "https://www.ole.com.ar/velez/bizarrap-velez-saludo-hinchas-aniversario-video_0_k9mCGTl0Pl.html",
-   "date": "2027-01-02T00:00:07+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "La Nación",
    "title": "El Gobierno enfrenta chispazos internos por los acuerdos con los gobernadores y activa el operativo contención",
    "summary": "Chubut generó la primera fricción; Karina Milei pidió “no mirar el árbol, sino el bosque”; se compensará con cargos en las listas legislativas",
    "link": "https://www.lanacion.com.ar/politica/el-gobierno-enfrenta-chispazos-internos-por-los-acuerdos-con-los-gobernadores-y-activa-el-operativo-nid01012027/",
    "date": "2027-01-01T23:59:48+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia",
-   "summary": "Fue capitán del equipo campeón de la Liga Regional de Río Cuarto y acaba de firmar en Atenas, que enfrentará al Xeneize en 32avos de final de la copa nacional",
-   "link": "https://www.infobae.com/deportes/2027/01/01/el-rival-de-boca-juniors-en-copa-argentina-ficho-a-un-futbolista-de-apellido-messi-su-historia/",
-   "date": "2027-01-01T23:43:23+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Olé",
-   "title": "Video: el primer blooper de 2027 ocurrió en la Championship",
-   "summary": "La Segunda División de Inglaterra fue testigo de un insólito gol en contra. ¿Quién lo convirtió?",
-   "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/video-blooper-2027-championship-norwich-lincoln-city_0_y8fUeaHqYa.html",
-   "date": "2027-01-01T23:08:24+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Se conoció el primer refuerzo del 2027 en la Primera División del fútbol argentino",
-   "summary": "El arquero César Rigamonti firmó con Instituto de Córdoba, que jugará Copa Sudamericana",
-   "link": "https://www.infobae.com/deportes/2027/01/01/se-conocio-el-primer-refuerzo-del-2027-en-la-primera-division-del-futbol-argentino/",
-   "date": "2027-01-01T22:54:30+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año",
-   "summary": "Al cierre del 2026 el 63% de las estafas se hacían con este método. Los agentes de IA ganan protagonismo y son capaces de ejecutar tareas de forma autónoma.",
-   "link": "https://www.clarin.com/economia/fraude-digital-inteligencia-artificial-ejecutara-95-ataques-ano_0_OSm5NmlXOX.html",
-   "date": "2027-01-01T22:47:12+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión",
-   "summary": "Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio. Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la hegemonía brasileña en Sudamérica.…",
-   "link": "https://www.clarin.com/deportes/boca-river-recargados-preparan-2027-copa-libertadores-principal-obsesion_0_OcjOhr03ZM.html",
-   "date": "2027-01-01T22:42:51+00:00"
   },
   {
    "category": "Argentina",
@@ -634,22 +882,6 @@
    "date": "2027-01-01T22:19:59+00:00"
   },
   {
-   "category": "Internacional",
-   "source": "BBC Mundo",
-   "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
-   "summary": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira.",
-   "link": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T22:19:27+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Extraña situación en la Premier League: un futbolista dejó de entrenarse hace 13 días y el técnico confesó que no sabe dónde está",
-   "summary": "La ausencia del delantero generó preocupación dentro del club inglés, que todavía no brindó detalles oficiales sobre la situación del jugador cedido por la Roma",
-   "link": "https://www.infobae.com/deportes/2027/01/01/extrana-situacion-en-la-premier-league-un-futbolista-dejo-de-entrenarse-hace-13-dias-y-el-tecnico-confeso-que-no-sabe-donde-esta/",
-   "date": "2027-01-01T22:13:05+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "Clarín",
    "title": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
@@ -666,14 +898,6 @@
    "date": "2027-01-01T21:54:00+00:00"
   },
   {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Se realizó el funeral del arquero del Santos y su hijo en una ceremonia privada: la presencia de Neymar y el dolor de su esposa",
-   "summary": "En el Salão Louvre del Memorial Necrópolis Ecuménica se llevó a cabo el último adiós a Diógenes Vinicius da Silva, quien perdió la vida tras un accidente de lancha en Búzios",
-   "link": "https://www.infobae.com/deportes/2027/01/01/se-realizo-el-funeral-del-arquero-del-santos-y-su-hijo-en-una-ceremonia-privada-la-presencia-de-neymar-y-el-dolor-de-su-esposa/",
-   "date": "2027-01-01T21:40:19+00:00"
-  },
-  {
    "category": "Argentina",
    "source": "La Nación",
    "title": "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto",
@@ -688,22 +912,6 @@
    "summary": "La entrevista de Rosemblat y cambios en la grilla impactaron en la oposición. El Presidente entra al 2027 con reclamos por los salarios y el empleo.",
    "link": "https://www.clarin.com/politica/pelea-comunicacion-altero-mundo-peronista-demandas-acechan-milei_0_4hlYyPwKzn.html",
    "date": "2027-01-01T21:34:30+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Sin un “plan platita”, el Gobierno apuesta al repunte de uno de los principales motores económicos para impulsar la actividad",
-   "summary": "Este año continuarán las licitaciones de los fondos de Anses para crédito hipotecario y se sumarán para pymes y prendarios. El BCRA ya creó un nuevo registro para ayudar el financiamiento de los comercios",
-   "link": "https://www.infobae.com/economia/2027/01/01/sin-un-plan-platita-el-gobierno-apuesta-al-repunte-de-uno-de-los-principales-motores-economicos-para-impulsar-la-actividad/",
-   "date": "2027-01-01T21:10:37+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Infobae Deportes",
-   "title": "Murió a los 77 años Ramón “Chango” Peña, ex futbolista de Boca Juniors que ganó tres títulos en el club",
-   "summary": "Falleció este 31 de diciembre por la noche. También jugó en San Lorenzo, Estudiantes de La Plata y el fútbol francés",
-   "link": "https://www.infobae.com/deportes/2027/01/01/murio-a-los-77-anos-ramon-chango-pena-ex-futbolista-de-boca-juniors-que-gano-tres-titulos-en-el-club/",
-   "date": "2027-01-01T21:10:16+00:00"
   },
   {
    "category": "Argentina",
@@ -732,18 +940,10 @@
   {
    "category": "Argentina",
    "source": "Clarín",
-   "title": "El plan de Milei para ganar en primera vuelta: los acuerdos de Karina y la pelea con Kicillof",
-   "summary": "El equilibrio frágil de La Libertad Avanza: entre el exitismo, la polarización con el gobernador bonearense y las negociaciones con gobernadores. El Presidente viaja al Foro Económico en Suiza y a Córdoba y se recluye en Olivos antes del inicio de las sesiones extraordinarias.",
+   "title": "Entre Davos, Jesús María, el Congreso y los acuerdos de Karina: los primeros pasos del plan para la reelección de Milei",
+   "summary": "El equilibrio frágil de La Libertad Avanza: entre el exitismo, la polarización con Kicillof, la sombra de Villarruel y las negociaciones con gobernadores. El Presidente viaja al Foro Económico en Suiza y a Córdoba y se recluye en Olivos antes del inicio de las sesiones…",
    "link": "https://www.clarin.com/politica/plan-milei-ganar-primera-vuelta-acuerdos-karina-pelea-kicillof_0_CRPTml4GlB.html",
    "date": "2027-01-01T20:47:43+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "El conmovedor adiós al arquero de Santos: Neymar viajó en helicóptero para el último homenaje a Diógenes y su familia",
-   "summary": "Entre otros futbolistas, estuvieron presentes Elano y César Sampaio. Sus restos están en el mismo cementerio que Pelé y otras figuras del deporte y la cultura brasileña.",
-   "link": "https://www.clarin.com/deportes/conmovedor-adios-arquero-santos-neymar-viajo-helicoptero-ultimo-homenaje-diogenes-familia_0_x37uFHNfQk.html",
-   "date": "2027-01-01T20:04:40+00:00"
   },
   {
    "category": "Argentina",
@@ -754,100 +954,12 @@
    "date": "2027-01-01T20:03:36+00:00"
   },
   {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
-   "summary": "Corría el año 1994. Vincent Connare , que había estudiado Bellas Artes en Nueva York, traía al mundo Comic Sans, una tipografía con más de 30 años de historia y que a día de hoy llega preinstalada en la inmensa mayoría de ordenadores de todo el mundo. Odiada y amada a partes…",
-   "link": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
-   "date": "2027-01-01T20:00:47+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Es uno de los instrumentos en pesos más rendidores contra la inflación y su uso se multiplicó en 2026: cómo funciona",
-   "summary": "Los depósitos ajustados por CER o UVA actualizan el capital según el avance de los precios, exigen una permanencia mínima de 90 días y cerraron el año con un stock de $2,23 billones",
-   "link": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
-   "date": "2027-01-01T19:52:30+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "El Pata Medina y su hijo van otra vez a un juicio oral por lavado de dinero y extorsiones a empresarios de la construcción",
-   "summary": "La Cámara Federal de Casación Penal anuló los sobreseimientos del ex jefe de la UOCRA de La Plata, su hijo y otros ocho acusados. La investigación había sido impulsada por la ex gobernadora María Eugenia Vidal y Patricia Bullrich durante el gobierno de Mauricio Macri.",
-   "link": "https://www.clarin.com/politica/pata-medina-hijo-van-vez-juicio-oral-lavado-dinero-extorsiones-empresarios-construccion_0_QT9g7QdLlA.html",
-   "date": "2027-01-01T19:11:01+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
-   "summary": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por las renovables, concretamente por la eólica y la solar, donde es líder…",
-   "link": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
-   "date": "2027-01-01T19:00:48+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "De la cocaína y la marihuana al Ozempic: las nuevas reglas antidoping que cambian el deporte mundial en 2027",
-   "summary": "El nuevo código modifica las sanciones por el consumo de drogas recreativas, contempla más situaciones de contaminación involuntaria y refuerza la protección de los menores de edad. Javier Milei firmó un DNU para adecuar la legislación argentina y evitar eventuales sanciones…",
-   "link": "https://www.clarin.com/deportes/cocaina-marihuana-ozempic-nuevas-reglas-antidoping-cambian-deporte-mundial-2027_0_OBfAE2CE1t.html",
-   "date": "2027-01-01T18:59:10+00:00"
-  },
-  {
    "category": "Internacional",
    "source": "BBC Mundo",
    "title": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
    "summary": "En una visita oficial guiada por autoridades cubanas, BBC Mundo acudió junto a más periodistas a la instalación militar atacada por EE.UU. El presidente Trump dice que los ataques tuvieron como objetivo armas que suponían una amenaza para su país, una afirmación que Cuba niega.",
    "link": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-01T18:56:39+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "Las provincias afrontan 2027 con menos recursos, cuentas ajustadas y presión para gastar más en un año electoral",
-   "summary": "La caída de las transferencias nacionales y de la recaudación propia redujo el margen fiscal; el desafío de los gobernadores será sostener el equilibrio sin resignar inversión pública",
-   "link": "https://www.lanacion.com.ar/politica/las-provincias-afrontan-2027-con-menos-recursos-cuentas-ajustadas-y-presion-para-gastar-en-un-ano-nid01012027/",
-   "date": "2027-01-01T18:43:51+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "La Nación",
-   "title": "Citaron a indagatoria al exintendente de La Plata Julio Garro por loteos ilegales",
-   "summary": "El exjefe comunal deberá presentarse el 19 de febrero; lo acusan de negociaciones incompatibles con el ejercicio de funciones públicas para facilitar countries y clubes de campo",
-   "link": "https://www.lanacion.com.ar/politica/citaron-a-indagatoria-al-exintendente-de-la-plata-julio-garro-por-loteos-ilegales-nid01012027/",
-   "date": "2027-01-01T18:41:56+00:00"
-  },
-  {
-   "category": "Deportes",
-   "source": "Clarín Deportes",
-   "title": "Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los rivales le gritaron \"Messi, Messi, Messi\"",
-   "summary": "El \"Bicho\" sigue a ocho tantos de los 1.000 y fue reemplazado en el final del duelo contra Al Hilal, que ganó 1-0 y abrió la brecha como líder a seis puntos. Mirá el resumen.",
-   "link": "https://www.clarin.com/deportes/cristiano-ronaldo-peor-inicio-2027-hizo-goles-nassr-perdio-clasico-rivales-gritaron-messi-messi-messi_0_LEGhvjv9oz.html",
-   "date": "2027-01-01T18:40:14+00:00"
-  },
-  {
-   "category": "Tecnología",
-   "source": "Xataka",
-   "title": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
-   "summary": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en mitad del pasillo de un supermercado. Sin embargo, desde el campo de la…",
-   "link": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
-   "date": "2027-01-01T18:00:49+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Las importaciones de bienes de consumo y autos desde China se duplicaron respecto de 2023",
-   "summary": "Frente a enero-noviembre de 2023, antes de la asunción de Javier Milei, las compras de bienes de consumo al país asiático aumentaron 63%, mientras que las de autos se multiplicaron por 17",
-   "link": "https://www.infobae.com/economia/2027/01/01/las-importaciones-de-bienes-de-consumo-y-autos-desde-china-se-duplicaron-respecto-de-2023/",
-   "date": "2027-01-01T17:45:45+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta",
-   "summary": "Prisma inhabilitó algunos plásticos como medida preventiva tras el hackeo que sufrió el 30 de diciembre. Cómo saber si tu tarjeta está afectada, qué datos revisar y qué pasa con las compras.",
-   "link": "https://www.clarin.com/economia/hackeo-empresa-procesa-pagos-visa-mastercard-american-express-paso-paso-hacer-bloquearon-tarjeta_0_VgSbreI7Cm.html",
-   "date": "2027-01-01T17:44:07+00:00"
   },
   {
    "category": "Argentina",
@@ -891,35 +1003,11 @@
   },
   {
    "category": "Economía",
-   "source": "Infobae Economía",
-   "title": "Supermercados alertaron por el avance de la informalidad comercial y advirtieron sobre el cierre de locales en el interior",
-   "summary": "El sector reclamó mayores controles y medidas para garantizar condiciones de competencia equitativas",
-   "link": "https://www.infobae.com/economia/2027/01/01/supermercados-alertaron-por-el-avance-de-la-informalidad-comercial-y-advirtieron-sobre-el-cierre-de-locales-en-el-interior/",
-   "date": "2027-01-01T15:52:42+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "El oro cerró su peor año desde 2013: qué pasó y por qué preocupa a la minería argentina",
-   "summary": "El metal perdió un 17% de su valor durante 2026 y retrocedió un 36% desde su máximo histórico de enero. Representa casi el 60% de las exportaciones mineras argentinas.",
-   "link": "https://www.clarin.com/energia-y-mineria/oro-cerro-peor-ano-2013-paso-preocupa-mineria-argentina_0_qwSWhm36n4.html",
-   "date": "2027-01-01T15:41:29+00:00"
-  },
-  {
-   "category": "Economía",
    "source": "Ámbito",
    "title": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1.600 millones en dos años",
    "summary": "El esquema de reducción gradual de los derechos de exportación comenzó a regir este 1° de enero y contempla recortes para la soja, el maíz, el sorgo y el girasol. El costo fiscal estimado será de u$s415 millones durante este año y trepará a u$s1.224 millones en 2028.",
    "link": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
    "date": "2027-01-01T15:31:00+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "BBC Mundo",
-   "title": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
-   "summary": "Una nueva exposición del pintor alemán Max Beckman incluye una obra perturbadora que plasma una escena caótica en un cabaret. ¿Qué auguraba?",
-   "link": "https://www.bbc.com/mundo/articles/c8e2dz1w30wo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T15:29:01+00:00"
   },
   {
    "category": "Internacional",
@@ -930,68 +1018,12 @@
    "date": "2027-01-01T14:16:33+00:00"
   },
   {
-   "category": "Argentina",
-   "source": "Clarín",
-   "title": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: \"Vamos a ganar las elecciones sin tener que hacer un Plan Platita\"",
-   "summary": "Durante la inesperada entrevista, realizada en vivo minutos de la medianoche, el Presidente además vaticinó un 2027 con menor inflación, recuperación salarial y crecimiento económico.",
-   "link": "https://www.clarin.com/politica/milei-hablo-streaming-brindis-ano-nuevo-aseguro-vamos-ganar-elecciones-tener-hacer-plan-platita_0_Uyrq0gE6E3.html",
-   "date": "2027-01-01T13:49:12+00:00"
-  },
-  {
    "category": "Internacional",
    "source": "BBC Mundo",
    "title": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
    "summary": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68.",
    "link": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-01T12:31:12+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "Deudas, narcotráfico y violencia: el trasfondo social de las nuevas formas del delito en la provincia de Buenos Aires",
-   "summary": "Un informe del Ministerio de Seguridad bonaerense revela que los conflictos por deudas de dinero crecieron 60% en 2026 y que en menos de dos años se registraron casi 5.000 episodios y 59 homicidios",
-   "link": "https://www.infobae.com/politica/2027/01/01/deudas-narcotrafico-y-violencia-el-trasfondo-social-de-las-nuevas-formas-del-delito-en-la-provincia-de-buenos-aires/",
-   "date": "2027-01-01T11:50:54+00:00"
-  },
-  {
-   "category": "Internacional",
-   "source": "BBC Mundo",
-   "title": "\"La mejor arma es sentarse a hablar\": las razones que convierten a Oslo en la capital mundial de la paz",
-   "summary": "Al cumplirse el 125º aniversario del Premio Nobel de la Paz, la capital noruega ofrece a los visitantes una lección sobre la confianza, el diálogo y la convivencia con el desacuerdo.",
-   "link": "https://www.bbc.com/mundo/articles/cm0rrzrkznyeo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T11:38:14+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Euro hoy en Panamá: precio y cotización de la divisa este viernes 1 de enero de 2027",
-   "summary": "Mirá la cotización del euro en Panamá, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-   "link": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_EydGmHrzVK.html",
-   "date": "2027-01-01T10:45:21+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Euro hoy en México: precio y cotización de la divisa este viernes 1 de enero de 2027",
-   "summary": "Mirá la cotización del euro en México, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-   "link": "https://www.clarin.com/economia/euro-hoy-en-mexico-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_SNaFVx5kKU.html",
-   "date": "2027-01-01T10:45:20+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Euro hoy en Honduras: precio y cotización de la divisa este viernes 1 de enero de 2027",
-   "summary": "Mirá la cotización del euro en Honduras, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-   "link": "https://www.clarin.com/economia/euro-hoy-en-honduras-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_ajUBXD3zdF.html",
-   "date": "2027-01-01T10:45:19+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Clarín Economía",
-   "title": "Euro hoy en Guatemala: precio y cotización de la divisa este viernes 1 de enero de 2027",
-   "summary": "Mirá la cotización del euro en Guatemala, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-   "link": "https://www.clarin.com/economia/euro-hoy-en-guatemala-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_U8kdo45pna.html",
-   "date": "2027-01-01T10:45:17+00:00"
   },
   {
    "category": "Economía",
@@ -1004,26 +1036,10 @@
   {
    "category": "Internacional",
    "source": "BBC Mundo",
-   "title": "En Fotos: las espectaculares celebraciones en el mundo para festejar la llegada de 2027",
-   "summary": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
-   "link": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T08:23:53+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "Río Negro: absolvieron a tres integrantes de una comunidad mapuche acusados de usurpación, pero sigue el conflicto por el desalojo",
-   "summary": "La Justicia provincial absolvió a tres integrantes de la lof Coronado Inalef en el marco de una causa penal iniciada en 2023. Sin embargo, la disputa territorial continúa abierta y, según la defensa, aún existe una orden de restitución del predio que ocupan cerca de El Bolsón",
-   "link": "https://www.infobae.com/politica/2027/01/01/rio-negro-absolvieron-a-tres-integrantes-de-una-comunidad-mapuche-acusados-de-usurpacion-pero-sigue-el-conflicto-por-el-desalojo/",
-   "date": "2027-01-01T04:26:50+00:00"
-  },
-  {
-   "category": "Argentina",
-   "source": "Infobae",
-   "title": "Rogelio Frigerio abogó por un acuerdo nacional LLA-PRO y planteó que Milei debe tener manos libres para definir su vice",
-   "summary": "“Tenemos la responsabilidad de construir una alternativa política en común”, dijo a Infobae el gobernador de Entre Ríos. Por otro lado, prefirió no opinar sobre si Patricia Bullrich debe integrar o no el binomio presidencial",
-   "link": "https://www.infobae.com/politica/2027/01/01/rogelio-frigerio-abogo-por-un-acuerdo-nacional-lla-pro-y-planteo-que-milei-debe-tener-manos-libres-para-definir-su-vice/",
-   "date": "2027-01-01T04:26:24+00:00"
+   "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+   "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
+   "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T09:12:11+00:00"
   },
   {
    "category": "Economía",
@@ -1072,22 +1088,6 @@
    "summary": "Economía formalizó la designación de María Josefina Rim, con fecha retroactiva a junio, y la de Gustavo Martin, a octubre. Son cargos transitorios.",
    "link": "https://www.ambito.com/economia/indec-el-gobierno-oficializo-dos-designaciones-clave-la-medicion-la-inflacion-n6361322",
    "date": "2026-12-31T12:28:00+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Ámbito",
-   "title": "Plazo fijo en pesos: cuánto invertir antes de fin de año para ganar $100.000 en enero de 2027",
-   "summary": "La capitalización de intereses permite potenciar el rendimiento mensual al renovar el capital acumulado tras el vencimiento de cada plazo fijo en enero.",
-   "link": "https://www.ambito.com/plazo-fijo-pesos-cuanto-invertir-antes-fin-ano-ganar-100000-enero-2027-n6360978",
-   "date": "2026-12-31T10:00:00+00:00"
-  },
-  {
-   "category": "Economía",
-   "source": "Ámbito",
-   "title": "La Fed advirtió sobre una nueva amenaza para la economía de EEUU que va más allá de la inflación",
-   "summary": "Las últimas minutas de la Reserva Federal revelaron una creciente preocupación por los ciberataques y su potencial impacto sobre el crecimiento, el empleo y el funcionamiento del sistema financiero.",
-   "link": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
-   "date": "2026-12-31T01:13:00+00:00"
   }
  ]
 }
